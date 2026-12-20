@@ -1,0 +1,62 @@
+[
+  {
+    "id": "live_comp_06",
+    "phase": "hop1",
+    "domains": ["haga-tachibana-tax.jp", "aurant-technologies.com", "sc-keiri.co.jp", "moneyforward.com", "issoh.co.jp", "moneyforward.com", "freee.co.jp", "freee.co.jp", "moneyforward.com", "aurant-technologies.com", "moneyforward.com"],
+    "summary": "freee公式・マネーフォワード公式：freeeはアドバンス以上で最大15段階承認ワークフロー・API上限5,000〜10,000回/日（スタンダード等は3,000回/日）；マネーフォワードは人事マスタ連動承認と秒間3回レート制限・プラン別仕訳上限。"
+  },
+  {
+    "id": "live_comp_07",
+    "phase": "hop1",
+    "domains": ["nih.gov", "adces.org", "youtube.com", "dexcom.com", "curedpharmacy.com", "dexcom.com", "dexcom.com", "freestyle.abbott"],
+    "summary": "PubMed/NIH + Dexcom/Abbott official support: clinical MARD in single-digit to low-double-digit range (~8%-13% across studies); frequent real-world adhesive peeling requiring overpatches and BLE signal loss from body blocking or OS app killing."
+  },
+  {
+    "id": "live_comp_08",
+    "phase": "hop1",
+    "domains": ["reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com"],
+    "summary": "Reddit real buyer feedback: Dreame edges micro-object avoidance (cables/pet waste) but has pathing quirks and difficult official warranty/support; Roborock leads in navigation/app stability and easier base-station washboard maintenance."
+  },
+  {
+    "id": "live_comp_09",
+    "phase": "hop1",
+    "domains": ["channel.io", "amazon.co.jp", "justanswer.jp", "reddit.com", "reddit.com", "brother.co.jp", "kirameki-ps.com", "printcast.app", "labelprintapp.com", "github.com"],
+    "summary": "Brother公式 + Amazon/Reddit/GitHub：macOSは公式フルパッケージドライバ導入必須（OS更新後に認識不具合時は再登録やRosetta確認）、GitHubにbrother_ql等のOSSライブラリあり；サードパーティ互換ロールはセンサー認識エラー報告あり。"
+  },
+  {
+    "id": "live_comp_10",
+    "phase": "hop1",
+    "domains": ["reddit.com", "reddit.com", "wearepresta.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com"],
+    "summary": "Reddit real merchant reports: Shopify charges 2%/1%/0.5% third-party transaction fee without Shopify Payments plus $100-$400/mo app creep; WooCommerce has zero platform fees but $500-$1,500/yr plugins plus self-hosted update breakage/developer maintenance."
+  },
+  {
+    "id": "live_comp_11",
+    "phase": "hop1",
+    "domains": ["reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "ecoflow.com", "ecoflow.com", "ecoflow.com", "ecoflow.com"],
+    "summary": "EcoFlow official warranty + Reddit r/Ecoflow_community: strict 0°C/32°F LiFePO4 BMS charge lockout, occasional firmware update glitches/false temp codes (requiring support rollback), standby AC inverter drain, and 2-to-5 year registration warranty."
+  },
+  {
+    "id": "live_comp_12",
+    "phase": "hop1",
+    "domains": ["ameblo.jp", "eprj.biz", "scs-uda.com", "reddit.com", "yahoo.co.jp", "eprj.biz", "blog.jp", "impress.co.jp", "kakaku.com", "hikage-blog.com", "kakaku.com", "omake.co.jp", "isp0228.org"],
+    "summary": "価格.com・Reddit・Impress：WF-1000XM5は公称ANC時8時間だがLDAC＋ANCフル活用時は実質約5時間との報告、光沢ボディが滑りやすくケースから取り出しにくい、ウレタン製イヤーピースは半年〜1年で劣化しやすい。"
+  },
+  {
+    "id": "live_comp_13",
+    "phase": "hop1",
+    "domains": ["robotomated.com", "reddit.com", "reddit.com", "reddit.com", "rtings.com", "youtube.com", "roboratings.com", "reddit.com", "reddit.com"],
+    "summary": "RTINGS + Reddit: Roborock S8 MaxV Ultra scores higher on carpet/pet hair via dual rubber rollers and more stable app; Dreame X40 Ultra excels on hard floors with spinning mop pads but faces harder warranty/customer support experiences."
+  },
+  {
+    "id": "live_comp_14",
+    "phase": "hop1",
+    "domains": ["hyphenxsolutions.com", "reddit.com", "genflows.com", "insightsalesglobal.com", "hyphenxsolutions.com", "moderninbound.com", "superdupr.com", "getaob.com"],
+    "summary": "Reddit + RevOps breakdown: HubSpot Marketing Hub Pro starts ~$800-890/mo with contact tier cliffs and mandatory $3,000-$7,000 vendor onboarding fee; Salesforce typically requires $10k-$50k+ partner implementation and ongoing admin overhead."
+  },
+  {
+    "id": "live_comp_15",
+    "phase": "hop1",
+    "domains": ["kakakumag.com", "omron.co.jp", "omron.co.jp", "omron.co.jp", "heart-sign.jp", "omron.co.jp", "omron.co.jp", "kakaku.com"],
+    "summary": "オムロン公式サポート・価格.com：上腕式は手首式より姿勢誤差が少なく精度が安定。OMRON connectアプリはBluetoothペアリング失敗や自動転送されない不具合報告があり、機器登録削除と再ペアリングが公式対処法。"
+  }
+]

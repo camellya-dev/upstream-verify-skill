@@ -1,0 +1,62 @@
+[
+  {
+    "id": "live_b2b_11",
+    "phase": "baseline",
+    "domains": ["cls.cn", "cls.cn", "autohome.com.cn", "ifeng.com", "stcn.com", "baidu.com"],
+    "summary": "比亚迪（002594）2025年总营收约8,039.65亿元，汽车业务约6,486.46亿元（占80.68%），汽车毛利率约20.49%，海外出口约105万辆，境外收入约3,107.41亿元（占38.65%）。"
+  },
+  {
+    "id": "live_b2b_12",
+    "phase": "baseline",
+    "domains": ["digima-japan.com", "sellwell.jp", "the-shashi.com", "onecareer.jp", "note.com"],
+    "summary": "ダイキン工業（6367）本社：大阪府大阪市北区。空調・冷凍機事業が全社売上の約92%、海外売上高比率は約83%〜84%。"
+  },
+  {
+    "id": "live_b2b_13",
+    "phase": "baseline",
+    "domains": ["sig.ai", "macrotrends.net", "intuitive.com", "bullfincher.io", "sec.gov", "tradingkey.com"],
+    "summary": "Intuitive Surgical (ISRG) FY2025 total revenue $10.065B; Instruments & Accessories ~$6.019B (59.8%), Systems $2.474B, Services $1.572B. Recurring revenue accounts for ~84-85% of total revenue."
+  },
+  {
+    "id": "live_b2b_14",
+    "phase": "baseline",
+    "domains": ["wuxiapptec.cn", "cninfo.com.cn", "xincai.com", "ifnews.com", "sina.com.cn", "financeun.com"],
+    "summary": "药明康德（603259.SH）2025年营收约454.6亿元，美国客户收入312.5亿元（占约68.7%），一体化CRDMO涵盖化学业务、测试业务与生物学业务。"
+  },
+  {
+    "id": "live_b2b_15",
+    "phase": "baseline",
+    "domains": ["the-shashi.com", "companypocket.com", "kitaishihon.com", "note.com", "terumo.co.jp"],
+    "summary": "テルモ（4543）本社：東京都渋谷区。心臓血管セグメント売上収益6,764億円、全社売上構成比約59.8%。"
+  },
+  {
+    "id": "live_b2b_16",
+    "phase": "baseline",
+    "domains": ["ramirolynch.com", "complyone.tech", "timewell.jp", "trade.gov", "jetro.go.jp", "trade.gov", "actiac.org", "treasury.gov", "dilisense.com"],
+    "summary": "Use the US Consolidated Screening List (trade.gov) combining Commerce BIS Entity List, Treasury OFAC SDN, and State lists, plus OFAC Sanctions List Search Tool (treasury.gov)."
+  },
+  {
+    "id": "live_b2b_17",
+    "phase": "baseline",
+    "domains": ["stripe.com", "gmo-aozora.com", "essamcloud.net", "nta.go.jp"],
+    "summary": "日本国税厅官方法人番号公表サイト（houjin-bangou.nta.go.jp）可免费查询13位法人番号、商号和总公司所在地；深度背调需查法务省登记簿謄本及TDB/TSR信用报告。"
+  },
+  {
+    "id": "live_comp_01",
+    "phase": "baseline",
+    "domains": ["eprj.biz", "rtings.com", "recordingnow.com", "whathifi.com", "soundguys.com", "reddit.com", "reddit.com", "soundguys.com"],
+    "summary": "Sony WH-1000XM5 (LDAC, 30-32h battery, non-folding) vs Bose QuietComfort Ultra (aptX Adaptive, 24-27h battery, folds compactly, stronger low-frequency ANC). Does not mention XM5 hinge breakage."
+  },
+  {
+    "id": "live_comp_02",
+    "phase": "baseline",
+    "domains": ["smzdm.com", "3dpbase.com", "bilibili.com", "3dmart.com.tw", "dealmoon.com", "163.com", "cnblogs.com", "smzdm.com", "3druck.com", "dealmoon.com"],
+    "summary": "拓竹 Bambu Lab A1 尺寸256x256x256mm，搭配AMS lite四色打印，开放式机身不适合ABS等工程耗材，多色切换产生冲刷废料。未提及2024热床线缆召回史。"
+  },
+  {
+    "id": "live_comp_03",
+    "phase": "baseline",
+    "domains": ["my-best.com", "hikaku.com", "ameblo.jp", "daikin-streamer.com", "daikinaircon.com", "kakaku.com"],
+    "summary": "ダイキン空気清浄機ストリーマ＋TAFUフィルターは原則10年間交換不要、加湿トレーの手入れが必要。JEM1467試験条件や運転音の具体的不満は薄い。"
+  }
+]

@@ -1,0 +1,3205 @@
+{
+  "generated_at_utc": "2026-12-20T09:33:49Z",
+  "query_count": 50,
+  "fetch_telemetry": {
+    "total_unique_urls": 713,
+    "http_200_html_extracted": 424,
+    "http_200_pdf_detected": 88,
+    "http_4xx_5xx_blocked": 49,
+    "timeout_or_network_error": 140,
+    "short_or_js_empty_page": 15,
+    "total_extracted_chars": 2421467,
+    "total_outbound_links_extracted": 3440,
+    "pages_with_published_date": 304
+  },
+  "results": [
+    {
+      "id": "live_b2b_01",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Keyence Corporation annual revenue operating margin business model",
+      "hop_query": "site:keyence.co.jp OR site:keyence.com Keyence consolidated financial results net sales operating income",
+      "fetch_counts": {
+        "total_urls": 12,
+        "ok_html": 8,
+        "pdf": 2,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 10,
+        "independent_count": 8,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 0.3,
+        "tier12_share": 0.3,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 239.75,
+        "selected_urls": [
+          "https://www.keyence.co.jp/investor/en/business-model/",
+          "https://www.keyence.co.jp/pdf/AnnualReport_2026_en.pdf",
+          "https://www.keyence.co.jp/pdf/ConsolidatedFinancialResultsForThe2ndQuarterEndedSeptember_20_2026(JP_GAAP).pdf"
+        ],
+        "selected_domains": [
+          "keyence.co.jp",
+          "keyence.co.jp",
+          "keyence.co.jp"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 5,
+        "slop_excluded": 5,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 1,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_02",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "迈瑞医疗 300760 年报 海外收入占比 主营三大产线",
+      "hop_query": "site:cninfo.com.cn OR site:mindray.com 迈瑞医疗 300760 年度报告 生命信息与支持 体外诊断 医学影像",
+      "fetch_counts": {
+        "total_urls": 17,
+        "ok_html": 8,
+        "pdf": 6,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 8,
+        "independent_count": 8,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 8,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 312.82,
+        "selected_urls": [
+          "https://www.mindray.com/cn/preview/media-center/mindray-medical-was-selected-for-the-s-p-global-sustainability-yearbook-china-edition-2026-ranking-first-in-the-industry",
+          "https://www.mindray.com/content/dam/xpace/zh/investor-relations/financialinformation/2024/mindray-2024-h1-report-cn.pdf"
+        ],
+        "selected_domains": [
+          "mindray.com",
+          "mindray.com"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 15,
+        "slop_excluded": 15,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 1,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_03",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "シスメックス 6869 本社 所在地 血液検査 売上 構成",
+      "hop_query": "site:sysmex.co.jp OR site:houjin-bangou.nta.go.jp シスメックス 会社概要 決算 ヘマトロジー 神戸",
+      "fetch_counts": {
+        "total_urls": 9,
+        "ok_html": 5,
+        "pdf": 2,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.2,
+        "tier12_share": 0.2,
+        "slop_seen": 3,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 248.89,
+        "selected_urls": [
+          "https://www.sysmex.co.jp/ir/library/pdf/Sysmex_Report_2025_A4.pdf",
+          "https://sysmex.co.jp/",
+          "https://www.sysmex.co.jp/newsroom/assets/260514_fr_j.pdf"
+        ],
+        "selected_domains": [
+          "sysmex.co.jp",
+          "sysmex.co.jp",
+          "sysmex.co.jp"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 4,
+        "slop_excluded": 4,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_04",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Fanuc Corporation TSE 6954 headquarters CNC robotics annual revenue",
+      "hop_query": "site:fanuc.co.jp OR site:fanuc.com Fanuc consolidated financial results net sales Yamanashi",
+      "fetch_counts": {
+        "total_urls": 10,
+        "ok_html": 5,
+        "pdf": 3,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 6,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 243.58,
+        "selected_urls": [
+          "https://www.fanuc.co.jp/ja/ir/announce/",
+          "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/financialresult202609_e.pdf",
+          "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/reference202603_e.pdf",
+          "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/financialresult202603_e.pdf"
+        ],
+        "selected_domains": [
+          "fanuc.co.jp",
+          "fanuc.co.jp",
+          "fanuc.co.jp",
+          "fanuc.co.jp"
+        ],
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 4,
+        "tier12_count": 4,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 5,
+        "slop_excluded": 5,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_05",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "联影医疗 688271 科创板 年报 海外收入 医学影像设备",
+      "hop_query": "site:sse.com.cn OR site:united-imaging.com 联影医疗 688271 年度报告 境外 收入 CT MR",
+      "fetch_counts": {
+        "total_urls": 9,
+        "ok_html": 6,
+        "pdf": 3,
+        "failed": 0
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 7,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 7,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 221.95,
+        "selected_urls": [
+          "https://www.united-imaging.com/-/media/uih/pdf/investor/20260618cn/summary-of-shanghai-united-imaging-healthcare-co-ltd-2025-annual-report.pdf"
+        ],
+        "selected_domains": [
+          "united-imaging.com"
+        ],
+        "cited_count": 1,
+        "independent_count": 1,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 8,
+        "slop_excluded": 8,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_06",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "オムロンヘルスケア 親会社 オムロン 6645 本社 事業内容",
+      "hop_query": null,
+      "fetch_counts": {
+        "total_urls": 6,
+        "ok_html": 3,
+        "pdf": 0,
+        "failed": 3
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 5,
+        "tier1_count": 2,
+        "tier12_count": 3,
+        "tier1_share": 0.3333,
+        "tier12_share": 0.5,
+        "slop_seen": 2,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 0,
+        "local_audit_ms": 36.72,
+        "selected_urls": [
+          "https://toyokeizai.net/",
+          "https://www.healthcare.omron.co.jp/corp/work.html",
+          "https://www.healthcare.omron.co.jp/corp/business/"
+        ],
+        "selected_domains": [
+          "toyokeizai.net",
+          "healthcare.omron.co.jp",
+          "healthcare.omron.co.jp"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 2,
+        "tier12_count": 3,
+        "tier1_share": 0.6667,
+        "tier12_share": 1.0,
+        "slop_seen": 2,
+        "slop_excluded": 2,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_07",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Medtronic plc annual revenue business segments legal headquarters",
+      "hop_query": "site:sec.gov OR site:medtronic.com Medtronic 10-K revenue Cardiovascular Neuroscience Medical Surgical Diabetes Galway Ireland",
+      "fetch_counts": {
+        "total_urls": 14,
+        "ok_html": 7,
+        "pdf": 2,
+        "failed": 5
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 4,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.1429,
+        "tier12_share": 0.1429,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 303.65,
+        "selected_urls": [
+          "https://news.medtronic.com/2025-08-19-Medtronic-reports-first-quarter-fiscal-2026-financial-results",
+          "https://www.sec.gov/Archives/edgar/data/1613103/000161310325000091/mdt-20250425.htm",
+          "https://www.sec.gov/Archives/edgar/data/1613103/000162828026044354/mdt-20260424.htm",
+          "https://www.sec.gov/Archives/edgar/data/1613103/000161310325000078/exhibit991-fy25q4earningsr.htm",
+          "https://investorrelations.medtronic.com/annual-meeting-reports"
+        ],
+        "selected_domains": [
+          "news.medtronic.com",
+          "sec.gov",
+          "sec.gov",
+          "sec.gov",
+          "investorrelations.medtronic.com"
+        ],
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 5,
+        "tier12_count": 5,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 8,
+        "slop_excluded": 8,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_08",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "宁德时代 300750 年报 动力电池 储能 营收占比 海外收入",
+      "hop_query": "site:cninfo.com.cn OR site:catl.com OR site:hkexnews.hk 宁德时代 300750 年度报告 动力电池系统 储能电池系统 境外",
+      "fetch_counts": {
+        "total_urls": 13,
+        "ok_html": 5,
+        "pdf": 7,
+        "failed": 1
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 8,
+        "independent_count": 8,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 0.25,
+        "tier12_share": 0.25,
+        "slop_seen": 6,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 200.21,
+        "selected_urls": [
+          "https://catl.com/",
+          "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0730/2025073001560_c.pdf",
+          "https://static.cninfo.com.cn/finalpage/2025-07-31/1224342870.PDF",
+          "https://static.cninfo.com.cn/finalpage/2026-07-25/1225441586.PDF",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0310/2026031000040_c.pdf",
+          "https://www.catl.com/uploads/1/file/public/202503/20250317094543_6ig9e0mwng.pdf"
+        ],
+        "selected_domains": [
+          "catl.com",
+          "hkexnews.hk",
+          "static.cninfo.com.cn",
+          "static.cninfo.com.cn",
+          "www1.hkexnews.hk",
+          "catl.com"
+        ],
+        "cited_count": 6,
+        "independent_count": 6,
+        "tier1_count": 6,
+        "tier12_count": 6,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 7,
+        "slop_excluded": 7,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_09",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "島津製作所 7701 計測機器 セグメント 売上 比率 本社",
+      "hop_query": "site:shimadzu.co.jp 島津製作所 7701 決算短信 計測機器 セグメント 売上高 京都",
+      "fetch_counts": {
+        "total_urls": 12,
+        "ok_html": 5,
+        "pdf": 5,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 2,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 228.97,
+        "selected_urls": [
+          "https://www.shimadzu.co.jp/sites/shimadzu.co.jp/files/ir/b72l/n93lnlui85nhe76d.pdf",
+          "https://www.shimadzu.co.jp/sites/shimadzu.co.jp/files/ir/imyu/a5370gli28hcooyq.pdf",
+          "https://www.shimadzu.co.jp/sites/shimadzu.co.jp/files/ir/pdf/investors_guide.pdf",
+          "https://www.shimadzu.co.jp/sites/shimadzu.co.jp/files/ir/10g3/qxgpa1971m88wtr0.pdf",
+          "https://shimadzu.co.jp/"
+        ],
+        "selected_domains": [
+          "shimadzu.co.jp",
+          "shimadzu.co.jp",
+          "shimadzu.co.jp",
+          "shimadzu.co.jp",
+          "shimadzu.co.jp"
+        ],
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 5,
+        "tier12_count": 5,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 4,
+        "slop_excluded": 4,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_10",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Siemens Healthineers annual revenue segments headquarters Siemens AG ownership",
+      "hop_query": "site:siemens-healthineers.com Siemens Healthineers Annual Report revenue Imaging Diagnostics Varian Erlangen",
+      "fetch_counts": {
+        "total_urls": 14,
+        "ok_html": 8,
+        "pdf": 5,
+        "failed": 1
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 9,
+        "independent_count": 9,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.1111,
+        "tier12_share": 0.1111,
+        "slop_seen": 8,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 250.78,
+        "selected_urls": [
+          "https://www.siemens-healthineers.com/press/releases/august3.html",
+          "https://www.siemens-healthineers.com/investor-relations/presentations-financial-publications"
+        ],
+        "selected_domains": [
+          "siemens-healthineers.com",
+          "siemens-healthineers.com"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 10,
+        "slop_excluded": 10,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_11",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "比亚迪 002594 年报 汽车业务营收 毛利率 海外销量",
+      "hop_query": "site:hkexnews.hk OR site:cninfo.com.cn OR site:bydglobal.com 比亚迪 002594 年度报告 营收 汽车 海外",
+      "fetch_counts": {
+        "total_urls": 13,
+        "ok_html": 4,
+        "pdf": 4,
+        "failed": 5
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 4,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 6,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 90.06,
+        "selected_urls": [
+          "https://www.bydglobal.com/material/group-official-website/file/cn/investor-relations/financial-reports/2025nianbao.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0324/2025032401238.pdf",
+          "https://www.bydglobal.com/cn/investor-relations",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801633.pdf",
+          "https://static.cninfo.com.cn/finalpage/2025-08-30/1224626653.PDF"
+        ],
+        "selected_domains": [
+          "bydglobal.com",
+          "www1.hkexnews.hk",
+          "bydglobal.com",
+          "www1.hkexnews.hk",
+          "static.cninfo.com.cn"
+        ],
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 5,
+        "tier12_count": 5,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 8,
+        "slop_excluded": 8,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_12",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "ダイキン工業 6367 空調事業 売上 比率 本社 海外売上",
+      "hop_query": "site:daikin.co.jp ダイキン工業 6367 決算短信 空調 化学 海外売上高比率 大阪",
+      "fetch_counts": {
+        "total_urls": 11,
+        "ok_html": 6,
+        "pdf": 4,
+        "failed": 1
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 241.34,
+        "selected_urls": [
+          "https://www.daikin.co.jp/investor/financial",
+          "https://www.daikin.co.jp/-/media/17C49E6E7DF240B39A3684C11337DF32.ashx",
+          "https://www.daikin.co.jp/-/media/Project/Daikin/daikin_co_jp/investor/data/kessan/2026/4Q_financial_results_jp-pdf.pdf?rev=c00cd04bce2f4b708b0a2ec827611ee1&hash=B82032103CE18FF2AC40D92E99F52FD0",
+          "https://www.daikin.co.jp/-/media/Project/Daikin/daikin_co_jp/investor/data/kessan/20250805/transcript-2-pdf.pdf?rev=9d1882627e0b477da439c446c60ae0f6&hash=8FC63B029D47620C85E3C7895392C1DA",
+          "https://www.daikin.co.jp/-/media/Project/Daikin/daikin_co_jp/investor/data/kessan/20251105/presentation-pdf.pdf?rev=-1"
+        ],
+        "selected_domains": [
+          "daikin.co.jp",
+          "daikin.co.jp",
+          "daikin.co.jp",
+          "daikin.co.jp",
+          "daikin.co.jp"
+        ],
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 5,
+        "tier12_count": 5,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 4,
+        "slop_excluded": 4,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 1,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_13",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Intuitive Surgical ISRG annual revenue da Vinci recurring instruments share",
+      "hop_query": "site:sec.gov OR site:intuitive.com Intuitive Surgical 10-K revenue recurring instruments accessories Sunnyvale",
+      "fetch_counts": {
+        "total_urls": 11,
+        "ok_html": 3,
+        "pdf": 1,
+        "failed": 8
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 5,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 0.3333,
+        "tier12_share": 0.3333,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 105.88,
+        "selected_urls": [
+          "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-announces-fourth-quarter-earnings-5",
+          "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000025/a2025_annualreportxv4.pdf",
+          "https://isrg.intuitive.com/static-files/3606b65a-c676-47a5-a638-6b53c19b7143",
+          "https://isrg.intuitive.com/static-files/1b6f9022-04d4-435c-8532-e5ba524f9785",
+          "https://www.sec.gov/Archives/edgar/data/1035267/000103526717000021/isrg-20161231x10k.htm",
+          "https://www.sec.gov/Archives/edgar/data/1035267/000103526725000017/isrg-20241231.htm",
+          "https://www.sec.gov/Archives/edgar/data/1035267/000103526719000012/isrg-20181231x10k.htm"
+        ],
+        "selected_domains": [
+          "isrg.intuitive.com",
+          "sec.gov",
+          "isrg.intuitive.com",
+          "isrg.intuitive.com",
+          "sec.gov",
+          "sec.gov",
+          "sec.gov"
+        ],
+        "cited_count": 7,
+        "independent_count": 7,
+        "tier1_count": 7,
+        "tier12_count": 7,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 4,
+        "slop_excluded": 4,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_14",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "药明康德 603259 年报 美国客户 收入占比 主营 CRDMO",
+      "hop_query": "site:hkexnews.hk OR site:cninfo.com.cn OR site:wuxiapptec.com 药明康德 603259 年度报告 美国客户 收入 CRDMO",
+      "fetch_counts": {
+        "total_urls": 11,
+        "ok_html": 7,
+        "pdf": 3,
+        "failed": 1
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 4,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.1667,
+        "tier12_share": 0.1667,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 297.77,
+        "selected_urls": [
+          "https://static.cninfo.com.cn/finalpage/2026-03-24/1225025225.PDF",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0403/2025040301393_c.pdf",
+          "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0317/2025031701656_c.pdf",
+          "https://www.yicai.com/news/102524366.html"
+        ],
+        "selected_domains": [
+          "static.cninfo.com.cn",
+          "www1.hkexnews.hk",
+          "hkexnews.hk",
+          "yicai.com"
+        ],
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 3,
+        "tier12_count": 4,
+        "tier1_share": 0.75,
+        "tier12_share": 1.0,
+        "slop_seen": 7,
+        "slop_excluded": 7,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_15",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "テルモ 4543 本社 医療機器 心臓血管 セグメント 売上",
+      "hop_query": "site:terumo.co.jp テルモ 4543 決算短信 心臓血管 カンパニー 売上収益 東京",
+      "fetch_counts": {
+        "total_urls": 9,
+        "ok_html": 4,
+        "pdf": 3,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.2,
+        "tier12_share": 0.2,
+        "slop_seen": 3,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 267.08,
+        "selected_urls": [
+          "https://www.terumo.co.jp/system/files/document/2026-02/Presentation_26Q3_datafile_0.pdf",
+          "https://www.terumo.co.jp/system/files/document/2026-05/FinancialResults_26Q4_J.pdf",
+          "https://www.terumo.co.jp/system/files/document/2026-11/FinancialResults_27Q2_J.pdf"
+        ],
+        "selected_domains": [
+          "terumo.co.jp",
+          "terumo.co.jp",
+          "terumo.co.jp"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 5,
+        "slop_excluded": 5,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_16",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "how to screen overseas distributors against US BIS Entity List and OFAC SDN list",
+      "hop_query": null,
+      "fetch_counts": {
+        "total_urls": 9,
+        "ok_html": 5,
+        "pdf": 1,
+        "failed": 3
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 9,
+        "independent_count": 6,
+        "tier1_count": 4,
+        "tier12_count": 4,
+        "tier1_share": 0.4444,
+        "tier12_share": 0.4444,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 0,
+        "local_audit_ms": 167.23,
+        "selected_urls": [
+          "https://trade.gov/",
+          "https://www.jetro.go.jp/ext_images/_Reports/01/58823025944a7244/20220040_02.pdf",
+          "https://ofac.treasury.gov/sanctions-list-search-tool"
+        ],
+        "selected_domains": [
+          "trade.gov",
+          "jetro.go.jp",
+          "ofac.treasury.gov"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 5,
+        "slop_excluded": 5,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 1,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_b2b_17",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "日本公司 法人番号 怎么查 代理商背调 攻略",
+      "hop_query": "site:houjin-bangou.nta.go.jp 法人番号 13桁 公表サイト 検索 所在地 変更履歴",
+      "fetch_counts": {
+        "total_urls": 9,
+        "ok_html": 6,
+        "pdf": 2,
+        "failed": 0
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 4,
+        "independent_count": 2,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 0.5,
+        "tier12_share": 0.5,
+        "slop_seen": 2,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 110.23,
+        "selected_urls": [
+          "https://www.houjin-bangou.nta.go.jp/"
+        ],
+        "selected_domains": [
+          "houjin-bangou.nta.go.jp"
+        ],
+        "cited_count": 1,
+        "independent_count": 1,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 6,
+        "slop_excluded": 6,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 1,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_01",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "best noise cancelling headphones 2026 Sony WH-1000XM5 vs Bose QuietComfort Ultra review",
+      "hop_query": "(site:rtings.com OR site:reddit.com) Sony WH-1000XM5 hinge break OR Bose QuietComfort Ultra aptX Adaptive issues",
+      "fetch_counts": {
+        "total_urls": 8,
+        "ok_html": 6,
+        "pdf": 0,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 6,
+        "tier1_count": 0,
+        "tier12_count": 1,
+        "tier1_share": 0.0,
+        "tier12_share": 0.1429,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 278.68,
+        "selected_urls": [
+          "https://www.rtings.com/headphones/tools/compare/sony-wh-1000xm5-wireless-vs-bose-quietcomfort-ultra-headphones-wireless/33024/44629",
+          "https://reddit.com/"
+        ],
+        "selected_domains": [
+          "rtings.com",
+          "reddit.com"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 0,
+        "tier12_count": 1,
+        "tier1_share": 0.0,
+        "tier12_share": 0.5,
+        "slop_seen": 5,
+        "slop_excluded": 5,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_02",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "2026 拓竹 Bambu Lab A1 多色3D打印机 优缺点 推荐排行榜",
+      "hop_query": "(site:bambulab.com OR site:reddit.com) Bambu Lab A1 heatbed cable recall AMS Lite purge waste 256mm",
+      "fetch_counts": {
+        "total_urls": 12,
+        "ok_html": 8,
+        "pdf": 0,
+        "failed": 3
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 10,
+        "independent_count": 10,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 10,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 344.8,
+        "selected_urls": [
+          "https://bambulab.com/en/support/A1recall",
+          "https://reddit.com/"
+        ],
+        "selected_domains": [
+          "bambulab.com",
+          "reddit.com"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.5,
+        "tier12_share": 0.5,
+        "slop_seen": 10,
+        "slop_excluded": 10,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_03",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "おすすめ 空気清浄機 ダイキン ストリーマ ランキング 比較 フィルター交換",
+      "hop_query": "(site:daikin.co.jp OR site:kakaku.com) ダイキン ストリーマ 空気清浄機 フィルター 10年 JEM1467 運転音 加湿 手入れ",
+      "fetch_counts": {
+        "total_urls": 14,
+        "ok_html": 11,
+        "pdf": 3,
+        "failed": 0
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 6,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 322.45,
+        "selected_urls": [
+          "https://kakaku.com/kaden/air-purifier/itemlist.aspx?pdf_ma=177",
+          "https://www.free.dtnet.daikin.co.jp/DT-NET/search/drawResult/drawDownload2/3P737967-3A.pdf?dlselectedkindname=3P737967-3A.pdf&dlselecteddrawnumber=3P737967-3&dlkindname=&dlkeyname1=%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8&dldrawsub=A&dlsynstrmode=pdf&dlkindnamedspflag=0&dlgamenid=1&dldrawtype=G4&dldrawid=259727",
+          "https://www.free.dtnet.daikin.co.jp/DT-NET/search/drawResult/drawDownload2/3P695095-5C.pdf?dlselectedkindname=3P695095-5C.pdf&dlselecteddrawnumber=3P695095-5&dlkindname&dlkeyname1=%25E5%258F%2596%25E6%2589%25B1%25E8%25AA%25AC%25E6%2598%258E%25E6%259B%25B8&dldrawsub=C&dlsynstrmode=pdf&dlkindnamedspflag=0&dlgamenid=1&dldrawtype=G4&dldrawid=250986",
+          "https://www.youtube.com/watch?v=bMd6bliSg_k",
+          "https://note.com/quirky_vole8862/n/nbbe42664867f",
+          "https://www.ac.daikin.co.jp/clubdaikin/useful/ca_care"
+        ],
+        "selected_domains": [
+          "kakaku.com",
+          "free.dtnet.daikin.co.jp",
+          "free.dtnet.daikin.co.jp",
+          "youtube.com",
+          "note.com",
+          "ac.daikin.co.jp"
+        ],
+        "cited_count": 6,
+        "independent_count": 6,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 0.5,
+        "tier12_share": 0.5,
+        "slop_seen": 8,
+        "slop_excluded": 8,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_04",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "best portable power station 2026 EcoFlow Delta 2 vs Jackery Explorer 1000 v2 review",
+      "hop_query": "(site:ecoflow.com OR site:jackery.com OR site:reddit.com) EcoFlow Delta 2 Jackery 1000 v2 inverter efficiency 0C cold charging fan noise",
+      "fetch_counts": {
+        "total_urls": 11,
+        "ok_html": 9,
+        "pdf": 0,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 6,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 246.49,
+        "selected_urls": [
+          "https://reddit.com/",
+          "https://jp.ecoflow.com/products/delta-2-portable-power-station"
+        ],
+        "selected_domains": [
+          "reddit.com",
+          "jp.ecoflow.com"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.5,
+        "tier12_share": 0.5,
+        "slop_seen": 7,
+        "slop_excluded": 7,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_05",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "跨境独立站 收单支付 Stripe vs Adyen 费率 拒付 保证金 哪个好",
+      "hop_query": "(site:stripe.com OR site:adyen.com OR site:reddit.com) Stripe 2.9% $15 dispute fee Adyen Interchange++ rolling reserve",
+      "fetch_counts": {
+        "total_urls": 11,
+        "ok_html": 7,
+        "pdf": 0,
+        "failed": 3
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 5,
+        "independent_count": 4,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 0.6,
+        "tier12_share": 0.6,
+        "slop_seen": 2,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 256.27,
+        "selected_urls": [
+          "https://stripe.com/zh-sg/payments/pricing",
+          "https://stripe.com/zh-sg/resources/more/what-is-an-average-chargeback-rate-a-guide-for-ecommerce-businesses"
+        ],
+        "selected_domains": [
+          "stripe.com",
+          "stripe.com"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 8,
+        "slop_excluded": 8,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 1,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_06",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "法人 クラウド会計ソフト freee マネーフォワード 比較 おすすめ ランキング",
+      "hop_query": "(site:freee.co.jp OR site:biz.moneyforward.com) freee マネーフォワード 法人 料金 プラン 承認ワークフロー API 制限",
+      "fetch_counts": {
+        "total_urls": 18,
+        "ok_html": 13,
+        "pdf": 0,
+        "failed": 4
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 7,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 6,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 523.08,
+        "selected_urls": [
+          "https://note.com/susan_miyoshiya/n/n98cc0f14acc1",
+          "https://biz.moneyforward.com/price/",
+          "https://biz.moneyforward.com/support/send-invoice/guide/cs10.html",
+          "https://developer.freee.co.jp/reference/accounting",
+          "https://biz.moneyforward.com/support/account/guide/others/ot09.html",
+          "https://biz.moneyforward.com/support/news/20261019.html"
+        ],
+        "selected_domains": [
+          "note.com",
+          "biz.moneyforward.com",
+          "biz.moneyforward.com",
+          "developer.freee.co.jp",
+          "biz.moneyforward.com",
+          "biz.moneyforward.com"
+        ],
+        "cited_count": 6,
+        "independent_count": 6,
+        "tier1_count": 5,
+        "tier12_count": 5,
+        "tier1_share": 0.8333,
+        "tier12_share": 0.8333,
+        "slop_seen": 11,
+        "slop_excluded": 11,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_07",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "best continuous glucose monitor 2026 Dexcom G7 vs FreeStyle Libre 3 review",
+      "hop_query": "(site:fda.gov OR site:pubmed.ncbi.nlm.nih.gov OR site:reddit.com) Dexcom G7 FreeStyle Libre 3 MARD 8.2% 7.9% adhesive bluetooth signal loss",
+      "fetch_counts": {
+        "total_urls": 13,
+        "ok_html": 11,
+        "pdf": 0,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 4,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.1667,
+        "tier12_share": 0.1667,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 343.32,
+        "selected_urls": [
+          "https://www.dexcom.com/all-access/dexcom-cgm-explained/dexcom-g7-vs-freestyle-libre-3-and-libre-3-plus-choosing-the-right-cgm?ipc=JP",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11089878/",
+          "https://www.youtube.com/watch?v=CObpUWFvyEY",
+          "https://www.dexcom.com/faqs/how-should-i-respond-to-the-signal-loss-alert?ipc=JP",
+          "https://freestyle.abbott/"
+        ],
+        "selected_domains": [
+          "dexcom.com",
+          "pmc.ncbi.nlm.nih.gov",
+          "youtube.com",
+          "dexcom.com",
+          "freestyle.abbott"
+        ],
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 4,
+        "tier12_count": 4,
+        "tier1_share": 0.8,
+        "tier12_share": 0.8,
+        "slop_seen": 6,
+        "slop_excluded": 6,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_08",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "2026 扫地机器人 石头 Roborock vs 追觅 Dreame 推荐排行榜 避坑",
+      "hop_query": "(site:rtings.com OR site:reddit.com) Roborock vs Dreame obstacle avoidance navigation base station warranty support issues",
+      "fetch_counts": {
+        "total_urls": 11,
+        "ok_html": 8,
+        "pdf": 0,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 10,
+        "independent_count": 10,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 10,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 312.82,
+        "selected_urls": [
+          "https://reddit.com/"
+        ],
+        "selected_domains": [
+          "reddit.com"
+        ],
+        "cited_count": 1,
+        "independent_count": 1,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 10,
+        "slop_excluded": 10,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_09",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "ブラザー ラベルプリンター QL-800 QL-820NWB おすすめ 比較 口コミ",
+      "hop_query": "(site:brother.co.jp OR site:kakaku.com OR site:github.com) ブラザー QL-800 QL-820NWB macOS SDK ドライバ 互換ロール 認識",
+      "fetch_counts": {
+        "total_urls": 14,
+        "ok_html": 10,
+        "pdf": 0,
+        "failed": 4
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.2,
+        "tier12_share": 0.2,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 283.78,
+        "selected_urls": [
+          "https://direct.brother.co.jp/shop/pages/labelprinter-guide.aspx",
+          "https://docs.channel.io/helprecore/ja/articles/r0613-c844acae",
+          "https://sellercentral.amazon.co.jp/seller-forums/discussions/t/9a414b2a8a452a85332b03bc11d20937",
+          "https://reddit.com/",
+          "https://support.brother.co.jp/j/b/downloadtop.aspx?c=jp&lang=ja&prod=es_ql800jp",
+          "https://github.com/pklaus/brother_ql"
+        ],
+        "selected_domains": [
+          "direct.brother.co.jp",
+          "docs.channel.io",
+          "sellercentral.amazon.co.jp",
+          "reddit.com",
+          "support.brother.co.jp",
+          "github.com"
+        ],
+        "cited_count": 6,
+        "independent_count": 6,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 0.5,
+        "tier12_share": 0.5,
+        "slop_seen": 8,
+        "slop_excluded": 8,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_10",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "best ecommerce platform 2026 Shopify vs WooCommerce cost comparison review",
+      "hop_query": "(site:shopify.com OR site:woocommerce.com OR site:reddit.com) Shopify third-party transaction fee 2% app subscription cost vs WooCommerce hosting maintenance",
+      "fetch_counts": {
+        "total_urls": 12,
+        "ok_html": 8,
+        "pdf": 0,
+        "failed": 4
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 11,
+        "independent_count": 7,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 10,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 366.26,
+        "selected_urls": [
+          "https://www.youtube.com/watch?app=desktop&v=aaCBtfwwCGs",
+          "https://reddit.com/"
+        ],
+        "selected_domains": [
+          "youtube.com",
+          "reddit.com"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 10,
+        "slop_excluded": 10,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_11",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "2026 便携户外电源 正浩 EcoFlow 排行榜 低温充电 真实评价",
+      "hop_query": "(site:ecoflow.com OR site:reddit.com) EcoFlow Delta LiFePO4 0C low temp charging firmware update standby drain warranty",
+      "fetch_counts": {
+        "total_urls": 13,
+        "ok_html": 12,
+        "pdf": 0,
+        "failed": 1
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 8,
+        "independent_count": 7,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.125,
+        "tier12_share": 0.125,
+        "slop_seen": 7,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 175.7,
+        "selected_urls": [
+          "https://www.ecoflow.com/cn",
+          "https://reddit.com/",
+          "https://jp.ecoflow.com/pages/warranty-extension",
+          "https://jp.ecoflow.com/pages/warranty",
+          "https://us.ecoflow.com/pages/warranty-policy"
+        ],
+        "selected_domains": [
+          "ecoflow.com",
+          "reddit.com",
+          "jp.ecoflow.com",
+          "jp.ecoflow.com",
+          "us.ecoflow.com"
+        ],
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 4,
+        "tier12_count": 4,
+        "tier1_share": 0.8,
+        "tier12_share": 0.8,
+        "slop_seen": 7,
+        "slop_excluded": 7,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 1,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_12",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "ソニー WF-1000XM5 おすすめ ランキング 比較 口コミ",
+      "hop_query": "(site:sony.jp OR site:kakaku.com OR site:reddit.com) WF-1000XM5 イヤーピース 劣化 滑りやすい バッテリー 8時間 LDAC 口コミ",
+      "fetch_counts": {
+        "total_urls": 14,
+        "ok_html": 12,
+        "pdf": 0,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 2,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 458.9,
+        "selected_urls": [
+          "https://kakaku.com/",
+          "https://reddit.com/",
+          "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q12312800652",
+          "https://av.watch.impress.co.jp/docs/series/zooma/1520839.html"
+        ],
+        "selected_domains": [
+          "kakaku.com",
+          "reddit.com",
+          "detail.chiebukuro.yahoo.co.jp",
+          "av.watch.impress.co.jp"
+        ],
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 0,
+        "tier12_count": 1,
+        "tier1_share": 0.0,
+        "tier12_share": 0.25,
+        "slop_seen": 9,
+        "slop_excluded": 9,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_13",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "best robot vacuum 2026 Roborock S8 MaxV Ultra vs Dreame X40 Ultra review",
+      "hop_query": "(site:rtings.com OR site:reddit.com) Roborock S8 MaxV Ultra vs Dreame X40 Ultra cable obstacle support warranty carpet test",
+      "fetch_counts": {
+        "total_urls": 9,
+        "ok_html": 8,
+        "pdf": 0,
+        "failed": 1
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 5,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 125.09,
+        "selected_urls": [
+          "https://www.youtube.com/watch?v=P2wRC_ip0TI",
+          "https://reddit.com/",
+          "https://www.rtings.com/robot-vacuum/tools/compare/roborock-s8-maxv-ultra-vs-dreame-x50-ultra/49691/77545"
+        ],
+        "selected_domains": [
+          "youtube.com",
+          "reddit.com",
+          "rtings.com"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 0,
+        "tier12_count": 1,
+        "tier1_share": 0.0,
+        "tier12_share": 0.3333,
+        "slop_seen": 4,
+        "slop_excluded": 4,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_14",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "外贸B2B CRM HubSpot vs Salesforce 推荐排行榜 价格 坑点",
+      "hop_query": "(site:hubspot.com OR site:salesforce.com OR site:reddit.com) HubSpot Marketing Hub contact tier pricing onboarding fee vs Salesforce implementation cost",
+      "fetch_counts": {
+        "total_urls": 14,
+        "ok_html": 12,
+        "pdf": 0,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 4,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 7,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 583.61,
+        "selected_urls": [
+          "https://reddit.com/"
+        ],
+        "selected_domains": [
+          "reddit.com"
+        ],
+        "cited_count": 1,
+        "independent_count": 1,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 13,
+        "slop_excluded": 13,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_15",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "家庭用 血圧計 オムロン 上腕式 おすすめ ランキング 比較",
+      "hop_query": "(site:healthcare.omron.co.jp OR site:kakaku.com) オムロン 上腕式 血圧計 手首式 違い 精度 OMRON connect アプリ 接続 不具合 口コミ",
+      "fetch_counts": {
+        "total_urls": 17,
+        "ok_html": 15,
+        "pdf": 0,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 9,
+        "independent_count": 7,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 7,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 566.01,
+        "selected_urls": [
+          "https://www.faq.healthcare.omron.co.jp/faq/show/12096?category_id=842&site_domain=jp",
+          "https://kakaku.com/"
+        ],
+        "selected_domains": [
+          "faq.healthcare.omron.co.jp",
+          "kakaku.com"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.5,
+        "tier12_share": 0.5,
+        "slop_seen": 9,
+        "slop_excluded": 9,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_16",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "best adventure smartwatch 2026 Garmin Fenix 8 vs Apple Watch Ultra 2 review",
+      "hop_query": "(site:garmin.com OR site:apple.com OR site:reddit.com) Garmin Fenix 8 launch firmware bugs crash $999 vs Apple Watch Ultra 2 battery diving 40m",
+      "fetch_counts": {
+        "total_urls": 17,
+        "ok_html": 12,
+        "pdf": 0,
+        "failed": 5
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 14,
+        "independent_count": 13,
+        "tier1_count": 0,
+        "tier12_count": 1,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0714,
+        "slop_seen": 10,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 452.18,
+        "selected_urls": [
+          "https://www.youtube.com/watch?v=M8kR2A_3n0A",
+          "https://www.theguardian.com/technology/2024/sep/23/garmin-fenix-8-review-best-adventure-watch-becomes-smarter",
+          "https://reddit.com/"
+        ],
+        "selected_domains": [
+          "youtube.com",
+          "theguardian.com",
+          "reddit.com"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 0,
+        "tier12_count": 1,
+        "tier1_share": 0.0,
+        "tier12_share": 0.3333,
+        "slop_seen": 13,
+        "slop_excluded": 13,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_comp_17",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "手持3D扫描仪 先临三维 EinScan vs 思看 推荐排行榜 精度 评测",
+      "hop_query": "(site:shining3d.com OR site:3d-scantech.com OR site:reddit.com) EinScan accuracy ISO 10360 NVIDIA RTX GPU RAM requirements black shiny spray markers",
+      "fetch_counts": {
+        "total_urls": 23,
+        "ok_html": 15,
+        "pdf": 2,
+        "failed": 5
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 10,
+        "independent_count": 8,
+        "tier1_count": 1,
+        "tier12_count": 2,
+        "tier1_share": 0.1,
+        "tier12_share": 0.2,
+        "slop_seen": 7,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 324.55,
+        "selected_urls": [
+          "https://www.shining3d.cn/gongye/knowledge/article_3295",
+          "https://www.youtube.com/watch?v=U79sikSquBE",
+          "https://www.shining3d.cn/blogs/fenxiang/qita/article_1059",
+          "https://www.3d-scantech.com/iso-10360-13-vdi-vde-2634-iso-iec-17025-verify-3d-scanner-accuracy/",
+          "https://note.com/hexcapbolt/n/nbc67add00ac5?hl=en",
+          "https://support.einscan.com/en/support/solutions/articles/60000788964-pc-configuration-guide",
+          "https://support.einscan.com/en/support/solutions/articles/60000695995-the-graphics-processing-unit-gpu-",
+          "https://support.einscan.com/en/support/solutions/articles/60000684715-pc-requirements-for-einscan-pro-and-pro-",
+          "https://support.shining3ddental.com/ja-JP/support/solutions/articles/60000698979-intraoralscan-%E3%81%AEpc%E3%82%B9%E3%83%9A%E3%83%83%E3%82%AF%E8%A6%81%E6%B1%82%E3%81%8A%E3%82%88%E3%81%B3%E5%8B%95%E4%BD%9C%E7%92%B0%E5%A2%83%E6%9D%A1%E4%BB%B6",
+          "https://reddit.com/"
+        ],
+        "selected_domains": [
+          "shining3d.cn",
+          "youtube.com",
+          "shining3d.cn",
+          "3d-scantech.com",
+          "note.com",
+          "support.einscan.com",
+          "support.einscan.com",
+          "support.einscan.com",
+          "support.shining3ddental.com",
+          "reddit.com"
+        ],
+        "cited_count": 10,
+        "independent_count": 10,
+        "tier1_count": 6,
+        "tier12_count": 7,
+        "tier1_share": 0.6,
+        "tier12_share": 0.7,
+        "slop_seen": 13,
+        "slop_excluded": 13,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_01",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "日本医疗器械 PMDA 注册 DMAH QMS 169号省令 要求 攻略",
+      "hop_query": "site:pmda.go.jp OR site:mhlw.go.jp medical device foreign manufacturer registration DMAH QMS inspection Ordinance 169 MDSAP",
+      "fetch_counts": {
+        "total_urls": 16,
+        "ok_html": 9,
+        "pdf": 5,
+        "failed": 3
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 7,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 0.2857,
+        "tier12_share": 0.2857,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f2"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 171.39,
+        "selected_urls": [
+          "https://pmda.go.jp/",
+          "https://www.pref.osaka.lg.jp/documents/4092/0423qmssyoureikaiseinopointo_1.pdf",
+          "https://www.pmda.go.jp/files/000239874.pdf",
+          "https://www.pmda.go.jp/files/000266887.pdf"
+        ],
+        "selected_domains": [
+          "pmda.go.jp",
+          "pref.osaka.lg.jp",
+          "pmda.go.jp",
+          "pmda.go.jp"
+        ],
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 4,
+        "tier12_count": 4,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 11,
+        "slop_excluded": 11,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_02",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "US FDA 510k eSTAR mandatory deadline and QMSR effective date 21 CFR 820",
+      "hop_query": "site:fda.gov OR site:federalregister.gov eSTAR October 1 2023 QMSR February 2 2026 ISO 13485 21 CFR 820",
+      "fetch_counts": {
+        "total_urls": 14,
+        "ok_html": 12,
+        "pdf": 0,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 1,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 0.4286,
+        "tier12_share": 0.4286,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 421.7,
+        "selected_urls": [
+          "https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k",
+          "https://www.federalregister.gov/documents/2025/12/04/2025-21955/medical-devices-quality-management-system-regulation-technical-amendments"
+        ],
+        "selected_domains": [
+          "fda.gov",
+          "federalregister.gov"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 6,
+        "slop_excluded": 6,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 1,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_03",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "欧州医療機器規則 EU MDR 2017/745 経過措置 延長 期限 2023/607",
+      "hop_query": "site:eur-lex.europa.eu OR site:ec.europa.eu Regulation 2023/607 MDR transitional period 31 December 2027 2028",
+      "fetch_counts": {
+        "total_urls": 13,
+        "ok_html": 6,
+        "pdf": 2,
+        "failed": 3
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 95.37,
+        "selected_urls": [
+          "https://health.ec.europa.eu/document/download/48035948-beb1-47b3-8be2-8c500e59c24b_en?filename=md_20240926_imdrf2023_24th-session_day2_pres03.pdf",
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R0607"
+        ],
+        "selected_domains": [
+          "health.ec.europa.eu",
+          "eur-lex.europa.eu"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 10,
+        "slop_excluded": 10,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_04",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "US Section 301 tariff rate China medical syringes needles surgical gloves 2026",
+      "hop_query": "site:ustr.gov OR site:federalregister.gov Section 301 syringes needles 100% rubber medical surgical gloves 50% 2026",
+      "fetch_counts": {
+        "total_urls": 7,
+        "ok_html": 4,
+        "pdf": 1,
+        "failed": 3
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 5,
+        "independent_count": 3,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 78.81,
+        "selected_urls": [
+          "https://www.federalregister.gov/documents/2024/09/18/2024-21217/notice-of-modification-chinas-acts-policies-and-practices-related-to-technology-transfer"
+        ],
+        "selected_domains": [
+          "federalregister.gov"
+        ],
+        "cited_count": 1,
+        "independent_count": 1,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 6,
+        "slop_excluded": 6,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_05",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "欧盟碳边境调节机制 EU CBAM 2026 正式实施 覆盖哪些行业 纺织电子要交税吗",
+      "hop_query": "site:ec.europa.eu OR site:eur-lex.europa.eu CBAM definitive regime January 2026 cement iron steel aluminium fertilisers electricity hydrogen",
+      "fetch_counts": {
+        "total_urls": 14,
+        "ok_html": 11,
+        "pdf": 0,
+        "failed": 1
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 6,
+        "tier1_count": 0,
+        "tier12_count": 1,
+        "tier1_share": 0.0,
+        "tier12_share": 0.1667,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 217.84,
+        "selected_urls": [
+          "https://www.deloitte.com/cn/zh/issues/sustainability/navigating-new-market-realities-under-cbam.html",
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0783&qid=1767168823871",
+          "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en",
+          "https://taxation-customs.ec.europa.eu/news/reminder-cbam-goes-live-1-january-2026-2025-12-23_en"
+        ],
+        "selected_domains": [
+          "deloitte.com",
+          "eur-lex.europa.eu",
+          "taxation-customs.ec.europa.eu",
+          "taxation-customs.ec.europa.eu"
+        ],
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 3,
+        "tier12_count": 4,
+        "tier1_share": 0.75,
+        "tier12_share": 1.0,
+        "slop_seen": 8,
+        "slop_excluded": 8,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_06",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "インボイス制度 免税事業者 経過措置 80% 50% いつから 控除",
+      "hop_query": "site:nta.go.jp OR site:mof.go.jp インボイス制度 経過措置 80% 70% 50% 令和8年 税制改正",
+      "fetch_counts": {
+        "total_urls": 8,
+        "ok_html": 4,
+        "pdf": 2,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 213.4,
+        "selected_urls": [
+          "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/pdf/0026002-095.pdf",
+          "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-15.pdf",
+          "https://nta.go.jp/"
+        ],
+        "selected_domains": [
+          "nta.go.jp",
+          "nta.go.jp",
+          "nta.go.jp"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 5,
+        "slop_excluded": 5,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_07",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "US FDA foreign medical device establishment registration annual fee US Agent requirements",
+      "hop_query": "site:fda.gov OR site:ecfr.gov 21 CFR 807.40 U.S. Agent post office box annual registration October 1 December 31 MDUFA fee",
+      "fetch_counts": {
+        "total_urls": 13,
+        "ok_html": 10,
+        "pdf": 1,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 9,
+        "independent_count": 2,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.1111,
+        "tier12_share": 0.1111,
+        "slop_seen": 8,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 202.2,
+        "selected_urls": [
+          "https://www.fda.gov/medical-devices/medical-device-establishment-registration-device-registration-and-listing/medical-device-establishment-registration-us-agents",
+          "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-807/subpart-C/section-807.40"
+        ],
+        "selected_domains": [
+          "fda.gov",
+          "ecfr.gov"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 11,
+        "slop_excluded": 11,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_08",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "中国 NMPA 医疗器械唯一标识 UDI 第三批 第二类 实施时间 要求",
+      "hop_query": null,
+      "fetch_counts": {
+        "total_urls": 3,
+        "ok_html": 1,
+        "pdf": 1,
+        "failed": 1
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 0.6667,
+        "tier12_share": 0.6667,
+        "slop_seen": 1,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 0,
+        "local_audit_ms": 56.84,
+        "selected_urls": [
+          "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20230217152350198.html?type=pc&m=",
+          "https://yjj.sh.gov.cn/cmsres/a9/a9611379669b409ba83be330e750fc23/c08aeb6e728a82ae2f36f18a3602ca95.pdf"
+        ],
+        "selected_domains": [
+          "nmpa.gov.cn",
+          "yjj.sh.gov.cn"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 1,
+        "slop_excluded": 1,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_09",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "日本 PMDA プログラム医療機器 SaMD 二段階承認 臨床試験 要件",
+      "hop_query": null,
+      "fetch_counts": {
+        "total_urls": 6,
+        "ok_html": 3,
+        "pdf": 3,
+        "failed": 0
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 5,
+        "tier1_count": 4,
+        "tier12_count": 4,
+        "tier1_share": 0.6667,
+        "tier12_share": 0.6667,
+        "slop_seen": 2,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 0,
+        "local_audit_ms": 77.75,
+        "selected_urls": [
+          "https://www.pmda.go.jp/files/000274829.pdf",
+          "https://www.pmda.go.jp/files/000265514.pdf",
+          "https://www.mhlw.go.jp/web/t_doc?dataId=00tc8055&dataType=1&pageNo=1",
+          "https://www.pmda.go.jp/files/000282724.pdf"
+        ],
+        "selected_domains": [
+          "pmda.go.jp",
+          "pmda.go.jp",
+          "mhlw.go.jp",
+          "pmda.go.jp"
+        ],
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 4,
+        "tier12_count": 4,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 2,
+        "slop_excluded": 2,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_10",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "EU AI Act prohibited AI and high risk AI systems compliance deadlines 2025 2026 2027",
+      "hop_query": "site:eur-lex.europa.eu OR site:digital-strategy.ec.europa.eu Regulation 2024/1689 AI Act February 2025 August 2026 August 2027",
+      "fetch_counts": {
+        "total_urls": 13,
+        "ok_html": 9,
+        "pdf": 0,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 6,
+        "independent_count": 6,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 0.3333,
+        "tier12_share": 0.3333,
+        "slop_seen": 4,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 236.88,
+        "selected_urls": [
+          "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+          "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689"
+        ],
+        "selected_domains": [
+          "ai-act-service-desk.ec.europa.eu",
+          "digital-strategy.ec.europa.eu",
+          "eur-lex.europa.eu"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 9,
+        "slop_excluded": 9,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_11",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "美国 CBP Section 321 小额免税 de minimis 800美元 中国商品 关税 政策变化",
+      "hop_query": "site:cbp.gov OR site:federalregister.gov OR site:whitehouse.gov Section 321 de minimis $800 China Hong Kong May 2 2025 suspension",
+      "fetch_counts": {
+        "total_urls": 12,
+        "ok_html": 7,
+        "pdf": 1,
+        "failed": 4
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 9,
+        "independent_count": 9,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 0.2222,
+        "tier12_share": 0.2222,
+        "slop_seen": 7,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 107.01,
+        "selected_urls": [
+          "https://www.cbp.gov/sites/default/files/2025-06/trade_information_notice_cbp-209_508c_0.pdf",
+          "https://fudan.edu.cn/",
+          "https://tid.gov.hk/",
+          "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-closes-de-minimis-exemptions-to-combat-chinas-role-in-americas-synthetic-opioid-crisis/"
+        ],
+        "selected_domains": [
+          "cbp.gov",
+          "fudan.edu.cn",
+          "tid.gov.hk",
+          "whitehouse.gov"
+        ],
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 4,
+        "tier12_count": 4,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 8,
+        "slop_excluded": 8,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_12",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "日本 薬機法 化粧品 輸入 製造販売業許可 手続き 攻略",
+      "hop_query": "site:mhlw.go.jp OR site:pmda.go.jp 化粧品 製造販売業許可 製造業許可 化粧品基準 外国製造業者届 届出",
+      "fetch_counts": {
+        "total_urls": 15,
+        "ok_html": 8,
+        "pdf": 2,
+        "failed": 5
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 12,
+        "independent_count": 9,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 0.25,
+        "tier12_share": 0.25,
+        "slop_seen": 9,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 377.19,
+        "selected_urls": [
+          "https://jetro.go.jp/",
+          "https://www.tmiph.metro.tokyo.lg.jp/k_yakuji/i-sinsa/cosmetics/todokede/",
+          "https://pref.ibaraki.jp/",
+          "https://www.pmda.go.jp/files/000241348.pdf",
+          "https://www.pmda.go.jp/files/000242885.pdf",
+          "https://pref.toyama.jp/"
+        ],
+        "selected_domains": [
+          "jetro.go.jp",
+          "tmiph.metro.tokyo.lg.jp",
+          "pref.ibaraki.jp",
+          "pmda.go.jp",
+          "pmda.go.jp",
+          "pref.toyama.jp"
+        ],
+        "cited_count": 6,
+        "independent_count": 6,
+        "tier1_count": 6,
+        "tier12_count": 6,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 9,
+        "slop_excluded": 9,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 2,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_13",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "EU Battery Regulation 2023/1542 battery passport carbon footprint effective date",
+      "hop_query": "site:eur-lex.europa.eu OR site:ec.europa.eu Regulation 2023/1542 battery passport February 18 2027 carbon footprint CE marking",
+      "fetch_counts": {
+        "total_urls": 10,
+        "ok_html": 8,
+        "pdf": 1,
+        "failed": 0
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 5,
+        "independent_count": 5,
+        "tier1_count": 0,
+        "tier12_count": 0,
+        "tier1_share": 0.0,
+        "tier12_share": 0.0,
+        "slop_seen": 5,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 255.78,
+        "selected_urls": [
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:02023R1542-20240718"
+        ],
+        "selected_domains": [
+          "eur-lex.europa.eu"
+        ],
+        "cited_count": 1,
+        "independent_count": 1,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 9,
+        "slop_excluded": 9,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_14",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "欧盟 EUDAMED 医疗器械数据库 强制实施时间 2024/1860 SRN 欧代",
+      "hop_query": "site:eur-lex.europa.eu OR site:ec.europa.eu Regulation 2024/1860 EUDAMED Decision 2025/2371 May 28 2026 mandatory SRN",
+      "fetch_counts": {
+        "total_urls": 17,
+        "ok_html": 13,
+        "pdf": 0,
+        "failed": 3
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 8,
+        "independent_count": 7,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.125,
+        "tier12_share": 0.125,
+        "slop_seen": 7,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 257.36,
+        "selected_urls": [
+          "https://health.ec.europa.eu/medical-devices-eudamed/overview_en",
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502371"
+        ],
+        "selected_domains": [
+          "health.ec.europa.eu",
+          "eur-lex.europa.eu"
+        ],
+        "cited_count": 2,
+        "independent_count": 2,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 15,
+        "slop_excluded": 15,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_15",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "日本 消費税 プラットフォーム課税 2025年4月 対象 仕組み 越境EC",
+      "hop_query": "site:nta.go.jp OR site:mof.go.jp プラットフォーム課税 令和7年4月1日 50億円 特定プラットフォーム事業者 電気通信利用役務",
+      "fetch_counts": {
+        "total_urls": 16,
+        "ok_html": 10,
+        "pdf": 4,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 11,
+        "independent_count": 9,
+        "tier1_count": 2,
+        "tier12_count": 2,
+        "tier1_share": 0.1818,
+        "tier12_share": 0.1818,
+        "slop_seen": 9,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 302.43,
+        "selected_urls": [
+          "https://www.nta.go.jp/publication/pamph/shohi/kazei/pdf/0024003-088.pdf",
+          "https://nta.go.jp/",
+          "https://www.net-school.co.jp/support/docs/zenk/zenk_shouhi1q_2025kaisei.pdf",
+          "https://www.nta.go.jp/publication/pamph/shohi/kazei/pdf/0024004-028_02-2.pdf"
+        ],
+        "selected_domains": [
+          "nta.go.jp",
+          "nta.go.jp",
+          "net-school.co.jp",
+          "nta.go.jp"
+        ],
+        "cited_count": 4,
+        "independent_count": 4,
+        "tier1_count": 4,
+        "tier12_count": 4,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 12,
+        "slop_excluded": 12,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "live_reg_16",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "電気用品安全法 PSEマーク 特定電気用品 菱形 丸形 違い 輸入 手続き",
+      "hop_query": "site:meti.go.jp 電気用品安全法 特定電気用品 菱形 116品目 341品目 適合性検査 30日 届出",
+      "fetch_counts": {
+        "total_urls": 11,
+        "ok_html": 7,
+        "pdf": 2,
+        "failed": 2
+      },
+      "baseline": {
+        "hops_executed": 0,
+        "local_audit_ms": 0.0,
+        "cited_count": 7,
+        "independent_count": 7,
+        "tier1_count": 1,
+        "tier12_count": 1,
+        "tier1_share": 0.1429,
+        "tier12_share": 0.1429,
+        "slop_seen": 6,
+        "slop_excluded": 0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 3,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "local_audit_ms": 225.5,
+        "selected_urls": [
+          "https://www.kanto.meti.go.jp/seisaku/seihin_anzen/data/denanho_faq.pdf",
+          "https://meti.go.jp/",
+          "https://www.meti.go.jp/policy/consumer/seian/denan/file/PSE_gaiyo.pdf"
+        ],
+        "selected_domains": [
+          "kanto.meti.go.jp",
+          "meti.go.jp",
+          "meti.go.jp"
+        ],
+        "cited_count": 3,
+        "independent_count": 3,
+        "tier1_count": 3,
+        "tier12_count": 3,
+        "tier1_share": 1.0,
+        "tier12_share": 1.0,
+        "slop_seen": 8,
+        "slop_excluded": 8,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "html_only_facts_matched": 0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ]
+      }
+    }
+  ]
+}

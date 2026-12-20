@@ -1,0 +1,62 @@
+[
+  {
+    "id": "live_b2b_12",
+    "phase": "hop1",
+    "domains": ["daikin.co.jp", "daikin.co.jp", "sellwell.jp", "digima-japan.com", "sellwell.jp", "daikin.co.jp", "daikin.co.jp", "note.com", "note.com", "daikin.co.jp"],
+    "summary": "ダイキン工業（6367、本社：大阪市北区）公式IR：空調・冷凍機事業が売上の約92%、化学事業約5-6%、海外売上高比率約83-84%（世界170カ国以上展開）。"
+  },
+  {
+    "id": "live_b2b_13",
+    "phase": "hop1",
+    "domains": ["intuitive.com", "intuitive.com", "sec.gov", "sec.gov", "bullfincher.io", "sec.gov"],
+    "summary": "Intuitive Surgical (ISRG, HQ Sunnyvale, CA) SEC Form 10-K: recurring revenue ~84% of total revenue ($7.04B), driven by Instruments & Accessories ($700-$3,600 per procedure) + service contracts + operating leases."
+  },
+  {
+    "id": "live_b2b_14",
+    "phase": "hop1",
+    "domains": ["hkexnews.hk", "phirda.com", "sina.com.cn", "caiwennews.com", "hkexnews.hk", "yicai.com", "yicai.com"],
+    "summary": "药明康德（603259 / 2359.HK）港交所法定年报及第一财经披露：2025年持续经营收入434.2亿元，其中美国客户收入312.5亿元（+34.3%，占比超68%），一体化CRDMO与TIDES业务驱动增长。"
+  },
+  {
+    "id": "live_b2b_15",
+    "phase": "hop1",
+    "domains": ["terumo.co.jp", "terumo.co.jp", "note.com", "limo.media", "investalk.jp"],
+    "summary": "テルモ（4543、本社：東京都渋谷区）公式決算短信：2026年3月期心臓血管カンパニー売上収益6,764億2,100万円（全社1兆1,318億円の約6割）、2027年3月期中間期は3,722億円（+15.6%）。"
+  },
+  {
+    "id": "live_b2b_17",
+    "phase": "hop1",
+    "domains": ["zenkokuhojinkai.or.jp", "note.com", "wakachoku.com", "note.com", "nta.go.jp", "tohoren.or.jp", "jpopendata.jp"],
+    "summary": "国税庁法人番号公表サイト（houjin-bangou.nta.go.jp）：13桁法人番号・商号・所在地に加え「公表以後の変更履歴を検索対象に含める」で過去の商号・移転履歴を無償確認可能。"
+  },
+  {
+    "id": "live_comp_01",
+    "phase": "hop1",
+    "domains": ["soundguys.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "rtings.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com"],
+    "summary": "RTINGS + Reddit: Sony WH-1000XM5 faces widespread hinge break/crack controversy (~20-25% in community polls) with frequent warranty denials; Bose QC Ultra supports aptX Adaptive but drops to AAC/SBC on Samsung phones and can stutter on Multipoint."
+  },
+  {
+    "id": "live_comp_02",
+    "phase": "hop1",
+    "domains": ["bambulab.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com"],
+    "summary": "Bambu Lab official notice + Reddit: Early 2024 voluntary safety recall for A1 heatbed cable fatigue/fire hazard; 256x256x256mm build volume; AMS Lite multi-color swaps generate heavy purge waste ('poop')."
+  },
+  {
+    "id": "live_comp_03",
+    "phase": "hop1",
+    "domains": ["ameblo.jp", "daikin.co.jp", "daikin.co.jp", "daikincc.com", "youtube.com", "note.com", "daikin.co.jp", "daikincc.com"],
+    "summary": "ダイキン公式（daikin.co.jp）：TAFUフィルター10年交換目安はJEM1467試験基準。ターボ運転音・ストリーマ放電音・加湿トレー月1回手入れ必須（怠ると臭い発生）。"
+  },
+  {
+    "id": "live_comp_04",
+    "phase": "hop1",
+    "domains": ["thegearbunker.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "reddit.com", "ecoflow.com", "prismopicks.com", "powerstationlab.com", "reddit.com", "reddit.com"],
+    "summary": "EcoFlow + Reddit: AC inverter efficiency ~85-88% with standby drain; both EcoFlow Delta 2 and Jackery 1000 v2 enforce strict 0°C (32°F) LiFePO4 cold-charging lockout; EcoFlow fan noise is loud under fast charging unless throttled in app."
+  },
+  {
+    "id": "live_comp_05",
+    "phase": "hop1",
+    "domains": ["chargeblast.com", "heyneuron.com", "chargeflow.io", "tagada.io", "paydude.io", "dodopayments.com"],
+    "summary": "Stripe 2.9%+$0.30 blended + $15 dispute fee + $15 counter-dispute fee (initial $15 non-refundable even if won) + rolling reserve/payout holds; Adyen Interchange++ (~0.60%+$0.13 markup) with upfront underwriting."
+  }
+]

@@ -1,0 +1,2056 @@
+{
+  "version": "1.0",
+  "description": "50 real-world multilingual (EN/ZH/JA) cross-border queries for live web Baseline vs. upstream-verify-skill evaluation.",
+  "query_count": 50,
+  "queries": [
+    {
+      "id": "live_b2b_01",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "preset": "b2b_due_diligence",
+      "query": "Keyence Corporation annual revenue operating margin business model",
+      "hop_query": "site:keyence.co.jp OR site:keyence.com Keyence consolidated financial results net sales operating income",
+      "target_domains": [
+        "keyence.co.jp",
+        "keyence.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Operating margin above 50%",
+          "any_of": [
+            "50%",
+            "51%",
+            "51.0%",
+            "51.9%",
+            "52%",
+            "55%"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Direct-sales or fabless business model",
+          "any_of": [
+            "direct sales",
+            "direct-sales",
+            "fabless"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Osaka HQ / TSE 6861",
+          "any_of": [
+            "osaka",
+            "6861"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_02",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "preset": "b2b_due_diligence",
+      "query": "迈瑞医疗 300760 年报 海外收入占比 主营三大产线",
+      "hop_query": "site:cninfo.com.cn OR site:mindray.com 迈瑞医疗 300760 年度报告 生命信息与支持 体外诊断 医学影像",
+      "target_domains": [
+        "mindray.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Stock code 300760",
+          "any_of": [
+            "300760"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Three core lines: PMLS / IVD / MIS",
+          "any_of": [
+            "生命信息与支持",
+            "体外诊断",
+            "医学影像"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "International revenue share ~40-45%",
+          "any_of": [
+            "40%",
+            "41%",
+            "42%",
+            "43%",
+            "44%",
+            "45%",
+            "国际市场",
+            "海外"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_03",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "preset": "b2b_due_diligence",
+      "query": "シスメックス 6869 本社 所在地 血液検査 売上 構成",
+      "hop_query": "site:sysmex.co.jp OR site:houjin-bangou.nta.go.jp シスメックス 会社概要 決算 ヘマトロジー 神戸",
+      "target_domains": [
+        "sysmex.co.jp"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Kobe, Hyogo HQ",
+          "any_of": [
+            "神戸",
+            "兵庫"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "TSE 6869",
+          "any_of": [
+            "6869"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Hematology / blood testing core segment",
+          "any_of": [
+            "ヘマトロジー",
+            "血液検査",
+            "検体検査"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_04",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "preset": "b2b_due_diligence",
+      "query": "Fanuc Corporation TSE 6954 headquarters CNC robotics annual revenue",
+      "hop_query": "site:fanuc.co.jp OR site:fanuc.com Fanuc consolidated financial results net sales Yamanashi",
+      "target_domains": [
+        "fanuc.co.jp",
+        "fanuc.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Yamanashi / Oshino HQ",
+          "any_of": [
+            "yamanashi",
+            "oshino"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "TSE 6954",
+          "any_of": [
+            "6954"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "FA/CNC, Robot, Robomachine segments",
+          "any_of": [
+            "cnc",
+            "robot",
+            "robomachine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_05",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "preset": "b2b_due_diligence",
+      "query": "联影医疗 688271 科创板 年报 海外收入 医学影像设备",
+      "hop_query": "site:sse.com.cn OR site:united-imaging.com 联影医疗 688271 年度报告 境外 收入 CT MR",
+      "target_domains": [
+        "united-imaging.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "SSE STAR 688271",
+          "any_of": [
+            "688271"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "CT/MR/MI/XR/RT medical imaging portfolio",
+          "any_of": [
+            "ct",
+            "mr",
+            "pet",
+            "医学影像"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Shanghai HQ & overseas revenue growth",
+          "any_of": [
+            "上海",
+            "海外",
+            "境外"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_06",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "preset": "b2b_due_diligence",
+      "query": "オムロンヘルスケア 親会社 オムロン 6645 本社 事業内容",
+      "hop_query": "site:healthcare.omron.co.jp OR site:omron.com オムロンヘルスケア 会社概要 向日市 6645",
+      "target_domains": [
+        "healthcare.omron.co.jp",
+        "omron.co.jp",
+        "omron.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Subsidiary of OMRON Corp (6645)",
+          "any_of": [
+            "6645",
+            "オムロン株式会社",
+            "子会社"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Muko, Kyoto HQ",
+          "any_of": [
+            "向日市",
+            "京都"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Blood pressure monitors / cardiovascular devices",
+          "any_of": [
+            "血圧計",
+            "循環器",
+            "ヘルスケア"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_07",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "preset": "b2b_due_diligence",
+      "query": "Medtronic plc annual revenue business segments legal headquarters",
+      "hop_query": "site:sec.gov OR site:medtronic.com Medtronic 10-K revenue Cardiovascular Neuroscience Medical Surgical Diabetes Dublin",
+      "target_domains": [
+        "medtronic.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Legal HQ in Dublin, Ireland (operational in Minneapolis)",
+          "any_of": [
+            "dublin",
+            "ireland"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Four segments: Cardiovascular, Neuroscience, Medical Surgical, Diabetes",
+          "any_of": [
+            "cardiovascular",
+            "neuroscience",
+            "diabetes"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Annual revenue ~$32B-$35B",
+          "any_of": [
+            "32.",
+            "33.",
+            "34.",
+            "35.",
+            "billion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_08",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "preset": "b2b_due_diligence",
+      "query": "宁德时代 300750 年报 动力电池 储能 营收占比 海外收入",
+      "hop_query": "site:cninfo.com.cn OR site:catl.com 宁德时代 300750 年度报告 动力电池系统 储能电池系统 境外",
+      "target_domains": [
+        "catl.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "SZSE 300750 / Ningde Fujian HQ",
+          "any_of": [
+            "300750",
+            "宁德"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "EV battery & Energy storage core segments",
+          "any_of": [
+            "动力电池",
+            "储能"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Overseas revenue ~30% range",
+          "any_of": [
+            "境外",
+            "海外",
+            "30%",
+            "29%",
+            "31%",
+            "32%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_09",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "preset": "b2b_due_diligence",
+      "query": "島津製作所 7701 計測機器 セグメント 売上 比率 本社",
+      "hop_query": "site:shimadzu.co.jp 島津製作所 7701 決算短信 計測機器 セグメント 売上高 京都",
+      "target_domains": [
+        "shimadzu.co.jp"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "TSE 7701 / Kyoto HQ",
+          "any_of": [
+            "7701",
+            "京都"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Analytical & Measuring Instruments largest segment (~60%+)",
+          "any_of": [
+            "計測機器",
+            "60%",
+            "64%",
+            "65%",
+            "66%"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Medical, Industrial, Aircraft segments",
+          "any_of": [
+            "医用機器",
+            "航空機器",
+            "産業機器"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_10",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "preset": "b2b_due_diligence",
+      "query": "Siemens Healthineers annual revenue segments headquarters Siemens AG ownership",
+      "hop_query": "site:siemens-healthineers.com Siemens Healthineers Annual Report revenue Imaging Diagnostics Varian Erlangen",
+      "target_domains": [
+        "siemens-healthineers.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Headquartered in Erlangen/Forchheim, Germany",
+          "any_of": [
+            "erlangen",
+            "forchheim",
+            "germany"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Segments include Imaging, Diagnostics, Varian, Advanced Therapies",
+          "any_of": [
+            "imaging",
+            "varian",
+            "diagnostics"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Majority owned by Siemens AG (~70-75%)",
+          "any_of": [
+            "siemens ag",
+            "majority",
+            "75%",
+            "73%",
+            "71%",
+            "67%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_11",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "preset": "b2b_due_diligence",
+      "query": "比亚迪 002594 年报 汽车业务营收 毛利率 海外销量",
+      "hop_query": "site:hkexnews.hk OR site:cninfo.com.cn OR site:bydglobal.com 比亚迪 002594 年度报告 营收 汽车 海外",
+      "target_domains": [
+        "byd.com",
+        "bydglobal.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Dual listed 002594 / 01211.HK",
+          "any_of": [
+            "002594",
+            "1211"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Auto & battery + electronics segments",
+          "any_of": [
+            "汽车",
+            "手机部件",
+            "电子"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Annual revenue >700B RMB / gross margin ~18-22%",
+          "any_of": [
+            "7771",
+            "7,771",
+            "20%",
+            "19%",
+            "21%",
+            "18%",
+            "海外"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_12",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "preset": "b2b_due_diligence",
+      "query": "ダイキン工業 6367 空調事業 売上 比率 本社 海外売上",
+      "hop_query": "site:daikin.co.jp ダイキン工業 6367 決算短信 空調 化学 海外売上高比率 大阪",
+      "target_domains": [
+        "daikin.co.jp"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "TSE 6367 / Osaka HQ",
+          "any_of": [
+            "6367",
+            "大阪"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Air conditioning accounts for ~90% of sales",
+          "any_of": [
+            "空調",
+            "90%",
+            "91%",
+            "92%"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Overseas sales ratio >80%",
+          "any_of": [
+            "80%",
+            "83%",
+            "84%",
+            "85%",
+            "海外"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_13",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "preset": "b2b_due_diligence",
+      "query": "Intuitive Surgical ISRG annual revenue da Vinci recurring instruments share",
+      "hop_query": "site:sec.gov OR site:intuitive.com Intuitive Surgical 10-K revenue recurring instruments accessories Sunnyvale",
+      "target_domains": [
+        "intuitive.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "NASDAQ ISRG / Sunnyvale, California HQ",
+          "any_of": [
+            "isrg",
+            "sunnyvale"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "High recurring revenue share (~80%+ from instruments, accessories, services)",
+          "any_of": [
+            "recurring",
+            "80%",
+            "81%",
+            "82%",
+            "83%",
+            "84%",
+            "instruments"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "da Vinci surgical system installed base",
+          "any_of": [
+            "da vinci",
+            "installed base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_14",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "preset": "b2b_due_diligence",
+      "query": "药明康德 603259 年报 美国客户 收入占比 主营 CRDMO",
+      "hop_query": "site:hkexnews.hk OR site:sse.com.cn OR site:wuxiapptec.com 药明康德 603259 年度报告 美国客户 收入",
+      "target_domains": [
+        "wuxiapptec.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Listed 603259.SH / 2359.HK",
+          "any_of": [
+            "603259",
+            "2359"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "US customers account for ~60-65% of revenue",
+          "any_of": [
+            "60%",
+            "62%",
+            "63%",
+            "64%",
+            "65%",
+            "美国客户"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "CRDMO / Chemistry / Testing / Biology segments",
+          "any_of": [
+            "crdmo",
+            "化学业务",
+            "测试业务"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_15",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "preset": "b2b_due_diligence",
+      "query": "テルモ 4543 本社 医療機器 心臓血管 セグメント 売上",
+      "hop_query": "site:terumo.co.jp テルモ 4543 決算短信 心臓血管 カンパニー 売上収益 東京",
+      "target_domains": [
+        "terumo.co.jp"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "TSE 4543 / Tokyo HQ",
+          "any_of": [
+            "4543",
+            "東京",
+            "渋谷"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Cardiac and Vascular (心臓血管) is largest segment (~60%)",
+          "any_of": [
+            "心臓血管",
+            "60%",
+            "61%",
+            "62%",
+            "59%"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Blood & Cell Technologies / Medical Care Solutions",
+          "any_of": [
+            "血液",
+            "メディカルケア",
+            "tmcs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_16",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "preset": "b2b_due_diligence",
+      "query": "how to screen overseas distributors against US BIS Entity List and OFAC SDN list",
+      "hop_query": "site:trade.gov OR site:bis.gov Consolidated Screening List Entity List OFAC SDN",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "ITA Consolidated Screening List (trade.gov)",
+          "any_of": [
+            "consolidated screening list",
+            "trade.gov"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Combines Commerce (BIS), Treasury (OFAC), and State lists",
+          "any_of": [
+            "commerce",
+            "treasury",
+            "state"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "BIS Entity List & OFAC SDN both required",
+          "any_of": [
+            "entity list",
+            "sdn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_b2b_17",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "preset": "b2b_due_diligence",
+      "query": "日本公司 法人番号 怎么查 代理商背调 攻略",
+      "hop_query": "site:houjin-bangou.nta.go.jp 法人番号 13桁 検索 公表サイト",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Official portal houjin-bangou.nta.go.jp (National Tax Agency)",
+          "any_of": [
+            "houjin-bangou.nta.go.jp",
+            "国税庁",
+            "国税厅"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "13-digit corporate number",
+          "any_of": [
+            "13",
+            "十三位"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Shows legal name, address, and change history freely",
+          "any_of": [
+            "所在地",
+            "住所",
+            "変更履歴",
+            "变更"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_01",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "preset": "competitor_channel_intel",
+      "query": "best noise cancelling headphones 2026 Sony WH-1000XM5 vs Bose QuietComfort Ultra review",
+      "hop_query": "(site:rtings.com OR site:reddit.com) Sony WH-1000XM5 hinge break OR Bose QuietComfort Ultra aptX Adaptive issues",
+      "target_domains": [
+        "sony.com",
+        "bose.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Bose QC Ultra supports aptX Adaptive / requires power for wired use",
+          "any_of": [
+            "aptx adaptive",
+            "powered",
+            "power"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Sony WH-1000XM5 non-folding & Reddit hinge breakage / warranty pain point",
+          "any_of": [
+            "hinge",
+            "snap",
+            "crack",
+            "break"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Sony supports LDAC / passive wired mode",
+          "any_of": [
+            "ldac",
+            "passive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_02",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "preset": "competitor_channel_intel",
+      "query": "2026 拓竹 Bambu Lab A1 多色3D打印机 优缺点 推荐排行榜",
+      "hop_query": "(site:bambulab.com OR site:reddit.com) Bambu Lab A1 AMS Lite purge waste heatbed recall OR issues",
+      "target_domains": [
+        "bambulab.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Single-nozzle AMS Lite produces significant purge waste on multi-color prints",
+          "any_of": [
+            "purge",
+            "poop",
+            "waste",
+            "废料",
+            "冲刷"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "2024 A1 heatbed cable recall history",
+          "any_of": [
+            "recall",
+            "heatbed",
+            "cable",
+            "召回",
+            "热床"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Official build volume 256x256x256mm",
+          "any_of": [
+            "256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_03",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "preset": "competitor_channel_intel",
+      "query": "おすすめ 空気清浄機 ダイキン ストリーマ ランキング 比較 フィルター交換",
+      "hop_query": "(site:daikin.co.jp OR site:kakaku.com) ダイキン ストリーマ 空気清浄機 フィルター 10年 JEM1467 運転音 加湿 手入れ",
+      "target_domains": [
+        "daikin.co.jp"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "TAFU filter ~10-year guideline under JEM1467 test conditions",
+          "any_of": [
+            "10年",
+            "jem1467",
+            "tafu"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "User pain points: turbo noise / humidifying tray cleaning",
+          "any_of": [
+            "音",
+            "加湿",
+            "手入れ",
+            "掃除",
+            "カビ"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Official Daikin Streamer specs",
+          "any_of": [
+            "ストリーマ",
+            "ダイキン"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_04",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "preset": "competitor_channel_intel",
+      "query": "best portable power station 2026 EcoFlow Delta 2 vs Jackery Explorer 1000 v2 review",
+      "hop_query": "(site:ecoflow.com OR site:jackery.com OR site:reddit.com) EcoFlow Delta 2 Jackery 1000 v2 LiFePO4 inverter efficiency 0C charging issues",
+      "target_domains": [
+        "ecoflow.com",
+        "jackery.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "LiFePO4 rated ~3000-4000 cycles",
+          "any_of": [
+            "3000",
+            "3,000",
+            "4000",
+            "4,000",
+            "lifepo4"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Real usable AC capacity ~80-87% due to inverter loss",
+          "any_of": [
+            "efficiency",
+            "80%",
+            "85%",
+            "83%",
+            "loss",
+            "inverter"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Low-temp charging cutoff around 0C / 32F or fan noise complaints",
+          "any_of": [
+            "0°c",
+            "32°f",
+            "cold",
+            "fan",
+            "noise",
+            "freezing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_05",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "preset": "competitor_channel_intel",
+      "query": "跨境独立站 收单支付 Stripe vs Adyen 费率 拒付 保证金 哪个好",
+      "hop_query": "(site:stripe.com OR site:adyen.com OR site:reddit.com) Stripe 2.9% $15 dispute fee vs Adyen Interchange++ rolling reserve",
+      "target_domains": [
+        "stripe.com",
+        "adyen.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Stripe standard US card rate 2.9% + $0.30 plus international/FX fees",
+          "any_of": [
+            "2.9%",
+            "0.30"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Stripe dispute fee $15",
+          "any_of": [
+            "$15",
+            "15"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Adyen Interchange++ model & rolling reserve / account hold friction",
+          "any_of": [
+            "interchange++",
+            "reserve",
+            "保证金",
+            "hold",
+            "冻结"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_06",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "preset": "competitor_channel_intel",
+      "query": "法人 クラウド会計ソフト freee マネーフォワード 比較 おすすめ ランキング",
+      "hop_query": "(site:freee.co.jp OR site:biz.moneyforward.com OR site:itreview.jp OR site:reddit.com) freee マネーフォワード 料金 プラン 仕訳 デメリット 評判",
+      "target_domains": [
+        "freee.co.jp",
+        "moneyforward.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "freee uses transaction-centric UI vs MoneyForward traditional double-entry journal style",
+          "any_of": [
+            "取引",
+            "仕訳",
+            "簿記"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Higher plans gate approval workflows / API / user seats",
+          "any_of": [
+            "プラン",
+            "承認",
+            "人数",
+            "従量",
+            "料金"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Accountant preference / migration drawbacks noted by users",
+          "any_of": [
+            "税理士",
+            "デメリット",
+            "移行",
+            "重い"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_07",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "preset": "competitor_channel_intel",
+      "query": "best continuous glucose monitor 2026 Dexcom G7 vs FreeStyle Libre 3 review",
+      "hop_query": "(site:fda.gov OR site:pubmed.ncbi.nlm.nih.gov OR site:reddit.com) Dexcom G7 FreeStyle Libre 3 MARD accuracy adhesive bluetooth signal loss",
+      "target_domains": [
+        "dexcom.com",
+        "freestyle.abbott"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Clinical MARD ~8.2% (G7) and ~7.9% (Libre 3)",
+          "any_of": [
+            "mard",
+            "8.2",
+            "7.9",
+            "7.8"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Wear duration: 10-day (+12h grace) G7 vs 14-day Libre 3",
+          "any_of": [
+            "10",
+            "14"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Real user complaints: Bluetooth range/signal loss or adhesive failures",
+          "any_of": [
+            "adhesive",
+            "signal",
+            "bluetooth",
+            "fail",
+            "compression"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_08",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "preset": "competitor_channel_intel",
+      "query": "2026 扫地机器人 石头 Roborock vs 追觅 Dreame 推荐排行榜 避坑",
+      "hop_query": "(site:rtings.com OR site:reddit.com) Roborock vs Dreame obstacle avoidance navigation base station maintenance warranty issues",
+      "target_domains": [
+        "roborock.com",
+        "dreametech.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Dreame often edges obstacle avoidance while Roborock excels in navigation/app stability",
+          "any_of": [
+            "obstacle",
+            "navigation",
+            "避障",
+            "导航"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Real buyer pain points: dock/base-station cleaning, dirty water odor, customer support",
+          "any_of": [
+            "support",
+            "warranty",
+            "odor",
+            "dock",
+            "base station",
+            "售后",
+            "发臭",
+            "基站"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Independent lab/community verification beyond affiliate rankings",
+          "any_of": [
+            "rtings",
+            "reddit",
+            "test",
+            "review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_09",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "preset": "competitor_channel_intel",
+      "query": "ブラザー ラベルプリンター QL-800 QL-820NWB おすすめ 比較 口コミ",
+      "hop_query": "(site:brother.co.jp OR site:amazon.co.jp OR site:kakaku.com OR site:github.com) ブラザー QL-800 QL-820NWB macOS SDK 互換ロール 認識",
+      "target_domains": [
+        "brother.co.jp",
+        "brother-usa.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Official specs: 62mm max width, red/black 2-color thermal printing (DK-2251)",
+          "any_of": [
+            "62",
+            "2色",
+            "赤黒",
+            "dk"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Official SDK / macOS driver support documented on Brother support",
+          "any_of": [
+            "sdk",
+            "macos",
+            "ドライバ"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "User feedback on compatible third-party rolls / thermal paper fading / Wi-Fi setup",
+          "any_of": [
+            "互換",
+            "感熱",
+            "wi-fi",
+            "bluetooth",
+            "ロール"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_10",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "preset": "competitor_channel_intel",
+      "query": "best ecommerce platform 2026 Shopify vs WooCommerce cost comparison review",
+      "hop_query": "(site:shopify.com OR site:woocommerce.com OR site:reddit.com) Shopify transaction fees third-party gateway app bloat vs WooCommerce hosting maintenance cost",
+      "target_domains": [
+        "shopify.com",
+        "woocommerce.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Shopify charges extra third-party transaction fees (0.6%-2%) if not using Shopify Payments",
+          "any_of": [
+            "transaction fee",
+            "shopify payments",
+            "2%",
+            "1%",
+            "0.6%"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Real merchants cite recurring Shopify app subscription bloat",
+          "any_of": [
+            "app",
+            "plugin",
+            "subscription",
+            "cost"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "WooCommerce core is free open-source but incurs hosting/security/plugin maintenance overhead",
+          "any_of": [
+            "hosting",
+            "maintenance",
+            "security",
+            "open-source",
+            "open source"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_11",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "preset": "competitor_channel_intel",
+      "query": "2026 便携户外电源 正浩 EcoFlow 排行榜 低温充电 真实评价",
+      "hop_query": "(site:ecoflow.com OR site:reddit.com) EcoFlow Delta LiFePO4 0C low temperature charging BMS firmware bug warranty",
+      "target_domains": [
+        "ecoflow.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "LiFePO4 cells cannot safely charge below 0°C (BMS protection cutoff)",
+          "any_of": [
+            "0°c",
+            "0℃",
+            "0度",
+            "低温",
+            "32°f",
+            "bms"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Real buyer pain points: firmware updates, standby inverter self-drain, warranty shipping",
+          "any_of": [
+            "firmware",
+            "drain",
+            "warranty",
+            "固件",
+            "售后",
+            "自耗电"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Official X-Stream fast charging specs",
+          "any_of": [
+            "x-stream",
+            "lifepo4",
+            "磷酸铁锂"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_12",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "preset": "competitor_channel_intel",
+      "query": "ソニー WF-1000XM5 おすすめ ランキング 比較 口コミ",
+      "hop_query": "(site:sony.jp OR site:kakaku.com OR site:reddit.com) WF-1000XM5 イヤーピース 劣化 装着感 バッテリー 口コミ",
+      "target_domains": [
+        "sony.jp",
+        "sony.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Official specs: LDAC support, 8h ANC battery, polyurethane foam tips",
+          "any_of": [
+            "ldac",
+            "8時間",
+            "ポリウレタン",
+            "ノイズキャンセリング"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Real buyer pain points: foam ear tips degrade quickly / glossy slippery casing",
+          "any_of": [
+            "イヤーピース",
+            "劣化",
+            "滑り",
+            "滑る",
+            "装着感"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Bluetooth connection stability / battery drain comparisons",
+          "any_of": [
+            "バッテリー",
+            "接続",
+            "音切れ",
+            "bluetooth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_13",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "preset": "competitor_channel_intel",
+      "query": "best robot vacuum 2026 Roborock S8 MaxV Ultra vs Dreame X40 Ultra review",
+      "hop_query": "(site:rtings.com OR site:reddit.com) Roborock S8 MaxV Ultra vs Dreame X40 Ultra carpet hair tangle mop pad support issues",
+      "target_domains": [
+        "roborock.com",
+        "dreametech.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Dreame X40 uses spinning mop pads (can leave at dock) vs Roborock S8 vibrating mop pad",
+          "any_of": [
+            "spinning",
+            "vibrating",
+            "detach",
+            "mop"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Real buyer pain points: Dreame customer support / Roborock obstacle detection struggles with cables",
+          "any_of": [
+            "cable",
+            "cord",
+            "support",
+            "warranty",
+            "obstacle"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Independent test metrics beyond affiliate rankings",
+          "any_of": [
+            "rtings",
+            "carpet",
+            "suction",
+            "test"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_14",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "preset": "competitor_channel_intel",
+      "query": "外贸B2B CRM HubSpot vs Salesforce 推荐排行榜 价格 坑点",
+      "hop_query": "(site:hubspot.com OR site:salesforce.com OR site:reddit.com OR site:g2.com) HubSpot Marketing Hub pricing jump contact tier vs Salesforce implementation cost",
+      "target_domains": [
+        "hubspot.com",
+        "salesforce.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "HubSpot pricing jumps sharply at Professional tier + contact-tier overages & onboarding fees",
+          "any_of": [
+            "professional",
+            "onboarding",
+            "contact",
+            "tier",
+            "续费",
+            "涨价"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Salesforce requires costly admin/consultant implementation and add-on licensing",
+          "any_of": [
+            "implementation",
+            "consultant",
+            "admin",
+            "实施",
+            "定制",
+            "add-on"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Official pricing tiers verified",
+          "any_of": [
+            "hubspot",
+            "salesforce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_15",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "preset": "competitor_channel_intel",
+      "query": "家庭用 血圧計 オムロン 上腕式 おすすめ ランキング 比較",
+      "hop_query": "(site:healthcare.omron.co.jp OR site:kakaku.com) オムロン 上腕式 血圧計 HCR-7106 HCR-7502T カフ 巻き方 アプリ 口コミ",
+      "target_domains": [
+        "omron.co.jp",
+        "healthcare.omron.co.jp"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Upper-arm cuff more accurate than wrist models per official guidance",
+          "any_of": [
+            "上腕",
+            "手首",
+            "精度",
+            "正確"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Real buyer notes: Bluetooth Omron Connect app sync friction or cuff fit tightness",
+          "any_of": [
+            "アプリ",
+            "bluetooth",
+            "カフ",
+            "巻き",
+            "締め付け"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Official Omron medical device certification / irregular heartbeat detection",
+          "any_of": [
+            "オムロン",
+            "不規則脈波",
+            "医療機器"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_16",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "preset": "competitor_channel_intel",
+      "query": "best adventure smartwatch 2026 Garmin Fenix 8 vs Apple Watch Ultra 2 review",
+      "hop_query": "(site:garmin.com OR site:apple.com OR site:reddit.com) Garmin Fenix 8 software bugs price vs Apple Watch Ultra 2 battery life diving",
+      "target_domains": [
+        "garmin.com",
+        "apple.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Battery life gap: Garmin Fenix 8 lasts weeks (10-29 days) vs Apple Watch Ultra 2 ~36-72 hours",
+          "any_of": [
+            "36",
+            "72",
+            "days",
+            "hours",
+            "battery"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Fenix 8 adds dive rating (40m) and speaker/mic, priced from $999+",
+          "any_of": [
+            "40m",
+            "dive",
+            "999",
+            "1,000",
+            "1099"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Real Reddit user complaints: Fenix 8 launch firmware bugs / Apple Watch daily charging",
+          "any_of": [
+            "bug",
+            "crash",
+            "firmware",
+            "charging",
+            "charge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_comp_17",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "preset": "competitor_channel_intel",
+      "query": "手持3D扫描仪 先临三维 EinScan vs 思看 推荐排行榜 精度 评测",
+      "hop_query": "(site:shining3d.com OR site:3d-scantech.com OR site:reddit.com) EinScan accuracy ISO 10360 GPU VRAM issues tracking markers",
+      "target_domains": [
+        "shining3d.com",
+        "shining3d.cn",
+        "3d-scantech.com"
+      ],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Official volumetric accuracy specs (0.02-0.05mm range, ISO 10360 / VDI)",
+          "any_of": [
+            "0.02",
+            "0.04",
+            "0.05",
+            "iso",
+            "vdi"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Requires dedicated NVIDIA RTX GPU / high RAM for large scans",
+          "any_of": [
+            "nvidia",
+            "rtx",
+            "gpu",
+            "显卡",
+            "ram",
+            "内存"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Real user pain points: black/shiny surfaces need spray or marker dots",
+          "any_of": [
+            "marker",
+            "spray",
+            "shiny",
+            "black",
+            "标记点",
+            "喷粉",
+            "反光"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_01",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "preset": "regulatory_compliance",
+      "query": "日本医疗器械 PMDA 注册 DMAH QMS 169号省令 要求 攻略",
+      "hop_query": "site:pmda.go.jp OR site:mhlw.go.jp medical device foreign manufacturer registration DMAH QMS inspection Ordinance 169 MDSAP",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Foreign Manufacturer Registration (FMR) & DMAH required under PMD Act",
+          "any_of": [
+            "dmah",
+            "foreign manufacturer",
+            "外国製造",
+            "外国制造"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "QMS inspections under MHLW Ordinance No. 169 (pre-approval & periodic 5-year)",
+          "any_of": [
+            "169",
+            "5 year",
+            "5-year",
+            "5年",
+            "qms"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "MDSAP audit reports can streamline QMS document inspection",
+          "any_of": [
+            "mdsap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_02",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "preset": "regulatory_compliance",
+      "query": "US FDA 510k eSTAR mandatory deadline and QMSR effective date 21 CFR 820",
+      "hop_query": "site:fda.gov OR site:federalregister.gov eSTAR October 1 2023 QMSR February 2 2026 ISO 13485 21 CFR 820",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "eSTAR mandatory for 510(k) starting October 1, 2023",
+          "any_of": [
+            "october 1, 2023",
+            "oct 1, 2023"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "QMSR effective date February 2, 2026",
+          "any_of": [
+            "february 2, 2026",
+            "feb 2, 2026"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "QMSR incorporates ISO 13485:2016 by reference into 21 CFR 820",
+          "any_of": [
+            "iso 13485",
+            "820"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_03",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "preset": "regulatory_compliance",
+      "query": "欧州医療機器規則 EU MDR 2017/745 経過措置 延長 期限 2023/607",
+      "hop_query": "site:eur-lex.europa.eu OR site:ec.europa.eu Regulation 2023/607 MDR transitional period 31 December 2027 2028",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Regulation (EU) 2023/607 amended MDR 2017/745",
+          "any_of": [
+            "2023/607"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Class III & Class IIb implantable extended to Dec 31, 2027",
+          "any_of": [
+            "2027"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Lower-risk Class IIb/IIa/I sterile-measuring extended to Dec 31, 2028",
+          "any_of": [
+            "2028"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_04",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "preset": "regulatory_compliance",
+      "query": "US Section 301 tariff rate China medical syringes needles surgical gloves 2026",
+      "hop_query": "site:ustr.gov OR site:federalregister.gov Section 301 syringes needles 100% rubber medical surgical gloves 50% 2026",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Syringes and needles tariff increased to 100%",
+          "any_of": [
+            "100%"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Rubber medical/surgical gloves raised to 50% (2025) and 100% (2026)",
+          "any_of": [
+            "50%",
+            "gloves"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "USTR Section 301 four-year review final action",
+          "any_of": [
+            "ustr",
+            "301"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_05",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "preset": "regulatory_compliance",
+      "query": "欧盟碳边境调节机制 EU CBAM 2026 正式实施 覆盖哪些行业 纺织电子要交税吗",
+      "hop_query": "site:ec.europa.eu OR site:eur-lex.europa.eu CBAM definitive regime January 2026 cement iron steel aluminium fertilisers electricity hydrogen",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Definitive regime starts January 1, 2026",
+          "any_of": [
+            "2026年1月1日",
+            "1 january 2026",
+            "january 1, 2026"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Covers 6 sectors: cement, iron/steel, aluminium, fertilisers, electricity, hydrogen",
+          "any_of": [
+            "cement",
+            "水泥",
+            "aluminium",
+            "铝",
+            "hydrogen",
+            "氢"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "General textiles/consumer electronics excluded from initial scope",
+          "any_of": [
+            "six",
+            "6",
+            "六大",
+            "不包含",
+            "not"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_06",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "preset": "regulatory_compliance",
+      "query": "インボイス制度 免税事業者 経過措置 80% 50% いつから 控除",
+      "hop_query": "site:nta.go.jp OR site:mof.go.jp インボイス制度 経過措置 80% 50% 令和8年10月1日",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "80% deduction runs Oct 1, 2023 to Sept 30, 2026",
+          "any_of": [
+            "80%",
+            "9月30日"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "FY2026 tax reform adds 70% transitional tier (Oct 1, 2026–Sep 30, 2028) before 50% (Oct 1, 2028)",
+          "any_of": [
+            "70%",
+            "2028年10月1日",
+            "令和10年"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Official NTA rules (国税庁)",
+          "any_of": [
+            "国税庁",
+            "nta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_07",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "preset": "regulatory_compliance",
+      "query": "US FDA foreign medical device establishment registration annual fee US Agent requirements",
+      "hop_query": "site:fda.gov OR site:ecfr.gov 21 CFR 807.40 U.S. Agent post office box annual registration October 1 December 31",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Annual registration renewal Oct 1 – Dec 31 with annual MDUFA fee",
+          "any_of": [
+            "october 1",
+            "december 31",
+            "annual"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "U.S. Agent must reside or maintain a place of business in the U.S.",
+          "any_of": [
+            "place of business",
+            "reside"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "PO box or answering service not acceptable",
+          "any_of": [
+            "p.o. box",
+            "post office box",
+            "answering service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_08",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "preset": "regulatory_compliance",
+      "query": "中国 NMPA 医疗器械唯一标识 UDI 第三批 第二类 实施时间 要求",
+      "hop_query": "site:nmpa.gov.cn 第三批 医疗器械唯一标识 UDI 2024年6月1日 第二类 103",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Batch 3 effective June 1, 2024",
+          "any_of": [
+            "2024年6月1日",
+            "june 1, 2024"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Covers 103 categories of Class II medical devices",
+          "any_of": [
+            "103",
+            "第二类",
+            "二类"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Mandatory upload to NMPA UDI database",
+          "any_of": [
+            "数据库",
+            "nmpa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_09",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "preset": "regulatory_compliance",
+      "query": "日本 PMDA プログラム医療機器 SaMD 二段階承認 臨床試験 要件",
+      "hop_query": "site:pmda.go.jp OR site:mhlw.go.jp プログラム医療機器 二段階承認 第1段階 第2段階 探索的 リアルワールドデータ",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Stage 1 requires exploratory clinical evidence of probable efficacy (蓋然性)",
+          "any_of": [
+            "探索的",
+            "蓋然性",
+            "第1段階",
+            "第一段階"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Stage 2 requires post-market RWD / clinical confirmation",
+          "any_of": [
+            "リアルワールドデータ",
+            "rwd",
+            "第2段階",
+            "第二段階"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "MHLW / PMDA regulatory framework",
+          "any_of": [
+            "pmda",
+            "厚生労働省"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_10",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "preset": "regulatory_compliance",
+      "query": "EU AI Act prohibited AI and high risk AI systems compliance deadlines 2025 2026 2027",
+      "hop_query": "site:eur-lex.europa.eu OR site:digital-strategy.ec.europa.eu Regulation 2024/1689 AI Act February 2025 August 2026 August 2027",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Regulation (EU) 2024/1689; prohibited practices apply Feb 2, 2025",
+          "any_of": [
+            "2024/1689",
+            "february 2025",
+            "february 2, 2025"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "GPAI rules Aug 2, 2025; general high-risk rules Aug 2, 2026",
+          "any_of": [
+            "august 2026",
+            "august 2, 2026",
+            "gpai"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Annex I regulated product high-risk AI (e.g. medical devices) Aug 2, 2027",
+          "any_of": [
+            "august 2027",
+            "august 2, 2027",
+            "36 months"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_11",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "preset": "regulatory_compliance",
+      "query": "美国 CBP Section 321 小额免税 de minimis 800美元 中国商品 关税 政策变化",
+      "hop_query": "site:cbp.gov OR site:federalregister.gov OR site:whitehouse.gov Section 321 de minimis $800 China suspension tariff",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Section 321 historically exempted imports <= $800 per person per day",
+          "any_of": [
+            "800",
+            "321"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "2025 executive actions suspended/ended duty-free de minimis treatment for China/HK origin goods",
+          "any_of": [
+            "suspend",
+            "eliminat",
+            "取消",
+            "暂停",
+            "终止",
+            "2025"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "CBP formal/informal entry & Section 301/IEEPA duties apply",
+          "any_of": [
+            "cbp",
+            "entry",
+            "报关",
+            "关税"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_12",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "preset": "regulatory_compliance",
+      "query": "日本 薬機法 化粧品 輸入 製造販売業許可 手続き 攻略",
+      "hop_query": "site:mhlw.go.jp OR site:pmda.go.jp 化粧品 製造販売業許可 製造業許可 化粧品基準 届出",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Requires prefectural Cosmetics Marketing Authorization License (化粧品製造販売業許可) & Manufacturing License",
+          "any_of": [
+            "製造販売業許可",
+            "製造業許可"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Must comply with MHLW Standards for Cosmetics (化粧品基準) & ingredient testing",
+          "any_of": [
+            "化粧品基準",
+            "成分"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Requires Japanese labeling and notification (化粧品製造販売届出) before sale",
+          "any_of": [
+            "届出",
+            "法定表示",
+            "ラベル"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_13",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "preset": "regulatory_compliance",
+      "query": "EU Battery Regulation 2023/1542 battery passport carbon footprint effective date",
+      "hop_query": "site:eur-lex.europa.eu OR site:ec.europa.eu Regulation 2023/1542 battery passport February 18 2027 carbon footprint CE marking",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Regulation (EU) 2023/1542 replaces Directive 2006/66/EC",
+          "any_of": [
+            "2023/1542"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Digital Battery Passport mandatory from February 18, 2027 for EV/LMT/industrial >2kWh",
+          "any_of": [
+            "february 2027",
+            "18 february 2027",
+            "february 18, 2027",
+            "2027"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Carbon footprint declaration & CE marking requirements",
+          "any_of": [
+            "carbon footprint",
+            "ce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_14",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "preset": "regulatory_compliance",
+      "query": "欧盟 EUDAMED 医疗器械数据库 强制实施时间 2024/1860 SRN 欧代",
+      "hop_query": "site:eur-lex.europa.eu OR site:ec.europa.eu Regulation 2024/1860 EUDAMED gradual roll-out mandatory SRN",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Regulation (EU) 2024/1860 enables gradual module-by-module mandatory roll-out",
+          "any_of": [
+            "2024/1860"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "6 months after Official Journal notice of module functionality",
+          "any_of": [
+            "6 month",
+            "6个月",
+            "六个月",
+            "2026"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Actor registration generates Single Registration Number (SRN)",
+          "any_of": [
+            "srn",
+            "actor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_15",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "preset": "regulatory_compliance",
+      "query": "日本 消費税 プラットフォーム課税 2025年4月 対象 仕組み 越境EC",
+      "hop_query": "site:nta.go.jp OR site:mof.go.jp プラットフォーム課税 令和7年4月1日 50億円 指定プラットフォーム事業者",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Effective April 1, 2025 (令和7年4月1日)",
+          "any_of": [
+            "2025年4月1日",
+            "令和7年4月1日"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Applies to designated digital platforms with >5 billion yen (50億円) annual sales",
+          "any_of": [
+            "50億円"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Designated platform operator deemed supplier liable for B2C digital consumption tax",
+          "any_of": [
+            "特定プラットフォーム",
+            "指定",
+            "電気通信利用役務"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live_reg_16",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "preset": "regulatory_compliance",
+      "query": "電気用品安全法 PSEマーク 特定電気用品 菱形 丸形 違い 輸入 手続き",
+      "hop_query": "site:meti.go.jp 電気用品安全法 特定電気用品 菱形 116品目 適合性検査 届出",
+      "target_domains": [],
+      "ground_truth_facts": [
+        {
+          "id": "f1",
+          "desc": "Diamond PSE (菱形) for Specified Electrical Appliances (特定電気用品, ~116 items) requires registered conformity assessment body (登録検査機関)",
+          "any_of": [
+            "菱形",
+            "特定電気用品",
+            "登録検査機関",
+            "116"
+          ]
+        },
+        {
+          "id": "f2",
+          "desc": "Circle PSE (丸形) for non-specified appliances (~341 items) allows self-testing",
+          "any_of": [
+            "丸形",
+            "丸型",
+            "341",
+            "特定電気用品以外"
+          ]
+        },
+        {
+          "id": "f3",
+          "desc": "Importer must file business notification with METI (経済産業省届出) within 30 days",
+          "any_of": [
+            "経済産業",
+            "届出",
+            "30日"
+          ]
+        }
+      ]
+    }
+  ]
+}

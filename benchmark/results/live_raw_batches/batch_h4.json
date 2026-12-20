@@ -1,0 +1,62 @@
+[
+  {
+    "id": "live_comp_16",
+    "phase": "hop1",
+    "domains": ["tomsguide.com", "aphnetworks.com", "kazaimazai.com", "cnet.com"],
+    "summary": "Garmin Fenix 8 ($999+, 10-29+ days battery, 40m EN13319 dive rating) suffered bumpy launch firmware bugs, crashes, and UI stutter reported on Reddit; Apple Watch Ultra 2 ($799, 36-72h battery, 40m dive) offers more mature software stability."
+  },
+  {
+    "id": "live_comp_17",
+    "phase": "hop1",
+    "domains": ["3d-scantech.com", "note.com", "exametra.com", "einstar.com", "einscan.com", "einscan.com", "einscan.com", "iguazu-3d.jp", "shining3ddental.com", "einstar.com", "3dprinter.co.jp", "reddit.com", "reddit.com", "kel-plm.com", "reddit.com"],
+    "summary": "Official Shining 3D/Scantech + Reddit: volumetric accuracy certified to ISO 10360-13 / VDI/VDE 2634; EinScan mandates NVIDIA CUDA RTX GPU (AMD unsupported) and recommends 32-64GB RAM; black/shiny surfaces often need vanishing scanning spray or reflective markers."
+  },
+  {
+    "id": "live_reg_01",
+    "phase": "hop1",
+    "domains": ["emergobyul.com", "pmda.go.jp", "mddionline.com", "pacificbridgemedical.com", "emergobyul.com", "pmda.go.jp", "askdona.com", "pmda.go.jp", "j-mdc.com", "pmda.go.jp", "pmda.go.jp", "freyrsolutions.com"],
+    "summary": "PMDA official pages (5 hits): Foreign Manufacturer Registration + DMAH mandatory; MHLW Ministerial Ordinance No. 169 harmonizes Chapter 2 with ISO 13485:2016 plus Japan-specific Chapter 3; QMS inspections required pre-approval and every 5 years; MDSAP reports can streamline document-based review."
+  },
+  {
+    "id": "live_reg_02",
+    "phase": "hop1",
+    "domains": ["fda.gov", "fda.gov", "fda.gov", "fda.gov", "federalregister.gov", "fda.gov", "federalregister.gov", "ibv.org", "ecompliance.co.jp"],
+    "summary": "FDA + Federal Register (7 T1 hits): eSTAR mandatory October 1, 2023 for 510(k); QMSR (21 CFR Part 820) effective February 2, 2026 incorporating ISO 13485:2016 by reference and replacing QSIT with Compliance Program 7382.850."
+  },
+  {
+    "id": "live_reg_03",
+    "phase": "hop1",
+    "domains": ["europa.eu", "lexim.ai", "mdrcert.com", "bsigroup.com", "europa.eu", "normiq.app", "europa.eu", "mdregulatory.com"],
+    "summary": "EUR-Lex / EC (3 europa.eu hits): Regulation (EU) 2023/607 extends MDR 2017/745 transitional deadlines to 31 December 2027 (Class III / IIb implantable) and 31 December 2028 (other IIb, IIa, Is/Im), subject to May/Sept 2024 QMS & NB agreement milestones, and permanently removes sell-off date."
+  },
+  {
+    "id": "live_reg_04",
+    "phase": "hop1",
+    "domains": ["tariffos.com", "tariffos.com", "federalregister.gov"],
+    "summary": "Federal Register official notice: Section 301 tariffs set at 100% for syringes/needles (HTS 9018.31/32, effective Sept 27, 2024) and phased increases on rubber medical/surgical gloves (HTS 4015.12.10) to 50% (2025) and 100% (Jan 1, 2026)."
+  },
+  {
+    "id": "live_reg_05",
+    "phase": "hop1",
+    "domains": ["europa.eu", "cbampulse.com", "europa.eu", "europa.eu", "dehst.de", "europa.eu", "europa.eu", "europa.eu", "climease.com"],
+    "summary": "European Commission (6 europa.eu hits): CBAM definitive regime effective Jan 1, 2026 across 6 sectors (cement, iron/steel, aluminium, fertilisers, electricity, hydrogen), authorised declarant required, 50-tonne net mass de minimis threshold (excluding electricity/hydrogen), first annual declaration due Sept 30, 2027."
+  },
+  {
+    "id": "live_reg_06",
+    "phase": "hop1",
+    "domains": ["nta.go.jp", "yayoi-kk.co.jp", "nta.go.jp", "macpa.jp", "macpa.jp", "nta.go.jp", "nta.go.jp"],
+    "summary": "国税庁公式（4件のnta.go.jp）：令和8年度税制改正により免税事業者仕入控除の経過措置が「80%（〜2026年9月30日）→70%（2026年10月1日〜2028年9月30日）→50%（2028年10月1日〜）→30%→0%」に変更、上限額も10億円から1億円へ引き下げ。"
+  },
+  {
+    "id": "live_reg_07",
+    "phase": "hop1",
+    "domains": ["ecfr.gov", "fda.gov", "medpass.org", "venable.com", "paxmed.com", "complizen.ai"],
+    "summary": "eCFR (21 CFR 807.40) + FDA official guidance: U.S. Agent must reside/maintain physical place of business in U.S. (P.O. box / answering service prohibited); annual registration renewal Oct 1–Dec 31 with mandatory annual MDUFA fee ($13,785 FY2027, no small business waiver)."
+  },
+  {
+    "id": "live_reg_10",
+    "phase": "hop1",
+    "domains": ["tum.de", "lx20lawfirm.com", "aipolicytracker.org", "reportact.com", "europa.eu", "weleadprojects.com", "europa.eu"],
+    "summary": "EUR-Lex / EC (2 europa.eu hits): Regulation (EU) 2024/1689 prohibited AI applied Feb 2, 2025; GPAI Aug 2025; transparency/general rules Aug 2, 2026; high-risk timelines adjusted into Dec 2027 / Aug 2028 via Digital Omnibus."
+  }
+]

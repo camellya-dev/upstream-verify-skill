@@ -1,0 +1,62 @@
+[
+  {
+    "id": "live_b2b_01",
+    "phase": "baseline",
+    "domains": ["keyence.co.jp", "companiesmarketcap.com", "umbrex.com", "note.com", "keyence.co.jp", "keyence.co.jp", "macrotrends.net", "tokyobrief.com", "morningstar.com", "note.com"],
+    "summary": "Keyence Corporation (TYO: 6861) net sales hovered around 1.04 trillion to 1.17 trillion yen+, operating margin between 50% and 57%, fabless manufacturing and direct consultative sales model, equity ratio >90%."
+  },
+  {
+    "id": "live_b2b_02",
+    "phase": "baseline",
+    "domains": ["ifeng.com", "zqrb.cn", "stcn.com", "baidu.com", "dfcfw.com", "21jingji.com", "sohu.com", "cnpharm.com"],
+    "summary": "迈瑞医疗（300760）国际业务收入占比已稳定突破50%（约53%），主营三大产线：体外诊断（IVD）、生命信息与支持、医学影像。"
+  },
+  {
+    "id": "live_b2b_03",
+    "phase": "baseline",
+    "domains": ["yomitoka.com", "mynavi.jp", "note.com", "sysmex.co.jp", "kigyo-scope.jp"],
+    "summary": "シスメックス（6869）本社所在地：兵庫県神戸市中央区脇浜海岸通1丁目5番1号。ヘマトロジー（血球計数検査）・血液凝固検査・尿検査が主力、試薬約61〜62%、海外売上高比率約88%。"
+  },
+  {
+    "id": "live_b2b_04",
+    "phase": "baseline",
+    "domains": ["verityrank.com", "note.com", "marketsandmarkets.com", "robo-ken.jp", "macrotrends.net", "stockanalysis.com"],
+    "summary": "Fanuc Corporation (TSE: 6954) HQ Oshino, Yamanashi Prefecture, Japan. FY2026 annual revenue 857.83B yen; Robot 378.61B (44.1%), FA/CNC 208.48B (24.3%), Robomachines 129.60B (15.1%), Service 141.14B."
+  },
+  {
+    "id": "live_b2b_05",
+    "phase": "baseline",
+    "domains": ["dfcfw.com", "baidu.com", "sina.com.cn", "10jqka.com.cn", "dfcfw.com", "sina.com.cn", "eastmoney.com", "dfcfw.com", "sina.com.cn"],
+    "summary": "联影医疗（688271.SH）覆盖MR、CT、MI（PET/CT、PET/MR）、XR、RT、超声、DSA医学影像设备，海外营业收入约34.31亿元，占总营收比重约24%-25%。"
+  },
+  {
+    "id": "live_b2b_06",
+    "phase": "baseline",
+    "domains": ["wikipedia.org", "toyokeizai.net", "mynavi.jp", "omron.co.jp", "kyokogyo.or.jp", "omron.co.jp"],
+    "summary": "親会社オムロン（6645、京都市下京区）の100%完全子会社オムロンヘルスケア（本社：京都府向日市）。血圧計・体温計・心電計など循環器・呼吸器・ペインマネジメント事業を展開。"
+  },
+  {
+    "id": "live_b2b_07",
+    "phase": "baseline",
+    "domains": ["wikipedia.org", "clarifo.com", "companiesmarketcap.com", "corporateinformation.com", "revenuebysegment.com", "meditechinsights.com", "medtronic.com"],
+    "summary": "Medtronic plc legal HQ Galway, Ireland, operational HQ Minneapolis. FY2026 revenue $36.36B (FY2025 $33.54B). Segments: Cardiovascular $13.98B, Neuroscience $10.29B, Medical Surgical $8.81B, Diabetes $3.11B."
+  },
+  {
+    "id": "live_b2b_08",
+    "phase": "baseline",
+    "domains": ["baidu.com", "ofweek.com", "catl.com", "hkexnews.hk", "dfcfw.com", "chujiewang.net", "sina.com.cn", "dfcfw.com"],
+    "summary": "宁德时代（300750.SZ / 3750.HK）主营动力电池系统（全球市占率39.2%）和储能电池系统（市占率30.4%），合计占营收85%以上，境外收入占比约30%-35%。"
+  },
+  {
+    "id": "live_b2b_09",
+    "phase": "baseline",
+    "domains": ["the-shashi.com", "note.com", "kitaishihon.com"],
+    "summary": "島津製作所（7701）本社：京都府京都市中京区。計測機器事業が売上高3,649億8百万円、売上高比率約65.1%の最大セグメント。"
+  },
+  {
+    "id": "live_b2b_10",
+    "phase": "baseline",
+    "domains": ["hdinresearch.com", "bccresearch.com", "companiesmarketcap.com", "statbase.org", "siemens.com", "mpo-mag.com", "siemens-healthineers.com", "scrvt.com", "siemens.com"],
+    "summary": "Siemens Healthineers HQ Erlangen, Germany. FY2026 revenue ~€23.63B (FY2025 €22.36B). Segments: Imaging, Precision Therapy (Varian), Diagnostics. Majority owned by Siemens AG (~70-75%)."
+  }
+]

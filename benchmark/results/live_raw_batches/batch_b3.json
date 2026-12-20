@@ -1,0 +1,62 @@
+[
+  {
+    "id": "live_comp_04",
+    "phase": "baseline",
+    "domains": ["poweredthrough.com", "youtube.com", "solargogear.com", "youtube.com", "reddit.com", "homepowerlab.com", "outdoortechlab.com"],
+    "summary": "EcoFlow Delta 2 (1,024Wh, LiFePO4 3,000+ cycles, 1,800W AC, expandable) vs Jackery Explorer 1000 v2 (1,070Wh, LiFePO4 4,000+ cycles, 1,500W AC, fixed capacity). Does not report inverter conversion efficiency loss or 0C BMS charging cutoff."
+  },
+  {
+    "id": "live_comp_05",
+    "phase": "baseline",
+    "domains": ["wise.com", "hsbc.com", "stripe.com", "stripe.com", "stripe.com"],
+    "summary": "Stripe flat 2.9%+$0.30 + ~1% FX fee, Stripe Radar, Rolling Reserve 5-10% or sudden freeze when dispute rate >1%; Adyen Interchange++ for high-volume merchants with Cash Reserve. Does not mention Stripe $15 dispute fee."
+  },
+  {
+    "id": "live_comp_06",
+    "phase": "baseline",
+    "domains": ["note.com", "it-trend.jp", "i-field-corp.co.jp", "mimosa.gr.jp", "accomp.jp", "yfpcrea.com", "leapal.jp"],
+    "summary": "freee会計は取引ベースの設計で初心者向け、マネーフォワードクラウド会計は従来の仕訳形式で経理経験者・税理士向け。プラン別のAPI・承認機能制限や動作負荷の具体比較なし。"
+  },
+  {
+    "id": "live_comp_07",
+    "phase": "baseline",
+    "domains": ["glucoly.app", "dexcom.com", "healthline.com", "type1strong.org", "adces.org", "integrateddiabetes.com"],
+    "summary": "Dexcom G7 (10-day + 12h grace / 15-day variant, 5-min readings, 30-min warm-up, wide AID pump support) vs FreeStyle Libre 3 Plus (15-day, 1-min readings, 60-min warm-up). Missing clinical MARD figures and real buyer Bluetooth/adhesive failure reports."
+  },
+  {
+    "id": "live_comp_08",
+    "phase": "baseline",
+    "domains": ["sina.cn", "sina.cn", "sohu.com", "toutiao.com", "smzdm.com", "sina.cn", "sina.cn", "zol.com.cn", "taobao.com", "ithome.com"],
+    "summary": "追觅堆料强（高吸力/割毛滚刷），石头算法稳定/机身薄（7.98cm），避坑基站发臭需选热风烘干。全部来源为中文门户与电商。"
+  },
+  {
+    "id": "live_comp_09",
+    "phase": "baseline",
+    "domains": ["logi-genba.com", "brother.co.jp", "ascii.jp", "zerocost-lab-jp.com", "irohanote.com"],
+    "summary": "ブラザーQL-800（USB専用）とQL-820NWB（Wi-Fi/Bluetooth/LAN対応）は最大62mm幅・赤黒2色感熱印刷対応。macOSドライバ/SDK詳細や互換ロール認識問題の記載なし。"
+  },
+  {
+    "id": "live_comp_10",
+    "phase": "baseline",
+    "domains": ["upbusinessco.com", "wearepresta.com", "scandiweb.com", "wearepresta.com", "komoju.com", "attors.com", "foureyesagency.com", "orbitlabco.com", "upbusinessco.com", "orbitlabco.com", "youtube.com", "elgrith.com"],
+    "summary": "Shopify ($29-$299/mo + app stacking + 0.6%-2% third-party transaction fee if not using Shopify Payments) vs WooCommerce (free open-source plugin + hosting/security/extensions maintenance)."
+  },
+  {
+    "id": "live_comp_11",
+    "phase": "baseline",
+    "domains": ["baidu.com", "baidu.com", "sohu.com", "chongdiantou.com", "sohu.com", "taobao.com", "ecoflow.com", "sohu.com"],
+    "summary": "正浩 EcoFlow 磷酸铁锂电池在0℃以下触发BMS低温保护限制充电，X-Stream快充快但风扇噪音偏大、机身较重。未提固件或售后细节。"
+  },
+  {
+    "id": "live_comp_12",
+    "phase": "baseline",
+    "domains": ["kakaku.com", "note.com", "my-best.com", "e-earphone.jp"],
+    "summary": "ソニーWF-1000XM5はLDAC・強力ノイズキャンセリング・小型化が好評。付属ウレタン製イヤーピースの劣化やフィット感への不満あり。"
+  },
+  {
+    "id": "live_comp_13",
+    "phase": "baseline",
+    "domains": ["youtube.com", "robotomated.com", "smartrobotreviews.com", "roboratings.com", "vacuumwars.com", "youtube.com", "youtube.com"],
+    "summary": "Roborock S8 MaxV Ultra (10,000Pa, VibraRise vibrating mop, DuoRoller) vs Dreame X40 Ultra (12,000Pa, dual spinning detachable mops, 70C wash). No mention of real buyer warranty/support complaints."
+  }
+]

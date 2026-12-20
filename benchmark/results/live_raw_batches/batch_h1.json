@@ -1,0 +1,62 @@
+[
+  {
+    "id": "live_b2b_01",
+    "phase": "hop1",
+    "domains": ["keyence.co.jp", "keyence.co.jp", "keyence.co.jp", "tokyobrief.com"],
+    "summary": "Keyence FY ended Mar 20, 2026: net sales 1,169,289M yen, operating income 595,759M yen, operating margin 51.0%. 1H FY2026 (ended Sep 20, 2026): net sales 735,399M yen (+34.9%), operating income 408,262M yen (+50.0%)."
+  },
+  {
+    "id": "live_b2b_02",
+    "phase": "hop1",
+    "domains": ["sina.com.cn", "mindray.com", "iyanbao.com", "cnpharm.com", "sina.com.cn", "cnpharm.com", "caclp.com", "cnpharm.com", "dfcfw.com", "mindray.com", "irlianmeng.com"],
+    "summary": "迈瑞医疗（300760）官方年报及官网披露三大核心业务：生命信息与支持、体外诊断（IVD）、医学影像，海外高端客户与全院级数智生态（设备+IT+AI）持续突破。"
+  },
+  {
+    "id": "live_b2b_03",
+    "phase": "hop1",
+    "domains": ["sysmex.co.jp", "wikipedia.org", "mynavi.jp", "crex-data.com", "sysmex.co.jp"],
+    "summary": "シスメックス株式会社（6869）本社：兵庫県神戸市中央区脇浜海岸通1丁目5番1号。2026年3月期連結売上高500,006百万円、営業利益51,831百万円。ヘマトロジー（血球計数）世界首位級。"
+  },
+  {
+    "id": "live_b2b_04",
+    "phase": "hop1",
+    "domains": ["fanuc.co.jp", "fanuc.co.jp", "fanuc.co.jp", "fanuc.co.jp"],
+    "summary": "FANUC CORPORATION HQ Oshino-mura, Yamanashi, Japan. FY ended Mar 31, 2026 net sales 857,831M yen (+7.6%), operating income 183,763M yen; 1H ended Sep 30, 2026 net sales 473,708M yen."
+  },
+  {
+    "id": "live_b2b_05",
+    "phase": "hop1",
+    "domains": ["dfcfw.com", "sina.com.cn", "united-imaging.com", "sina.com.cn", "10jqka.com.cn"],
+    "summary": "联影医疗（688271）2025年海外业务收入34.31亿元（+51.39%），占总营收24.86%，覆盖CT（35.45亿元）、MR、MI、XR、RT全线高端医疗装备，进驻全球100+国家和地区。"
+  },
+  {
+    "id": "live_b2b_07",
+    "phase": "hop1",
+    "domains": ["sec.gov", "sec.gov", "sec.gov", "meditechinsights.com", "investorroom.com", "investorroom.com", "stockanalysis.com", "medtronic.com", "investorroom.com"],
+    "summary": "Medtronic plc SEC Form 10-K: incorporated in Ireland, executive HQ Galway, Ireland (operational Minneapolis). Annual revenue >$36B (~$36.36B). Portfolios: Cardiovascular (~$13.9B+), Neuroscience, Medical Surgical, Diabetes (noting MiniMed IPO segment disclosure updates)."
+  },
+  {
+    "id": "live_b2b_08",
+    "phase": "hop1",
+    "domains": ["cninfo.com.cn", "catl.com", "cninfo.com.cn", "hkexnews.hk", "hkexnews.hk", "sina.com.cn", "catl.com"],
+    "summary": "宁德时代（300750.SZ / 03750.HK）官方年报披露动力电池系统（全球市占率39.2%第一）与储能电池系统（市占率30.4%第一）为核心主业，海外制造基地与境外渗透率持续提升。"
+  },
+  {
+    "id": "live_b2b_09",
+    "phase": "hop1",
+    "domains": ["shimadzu.co.jp", "shimadzu.co.jp", "shimadzu.co.jp", "shimadzu.co.jp", "biggo.jp", "shimadzu.co.jp", "irbank.net", "shimadzu.co.jp", "youtube.com"],
+    "summary": "株式会社島津製作所（7701、本社：京都市中京区）公式決算短信：計測機器・医用機器・産業機器・航空機器の4セグメントを展開し、計測機器事業が売上高の大部分（約65%）を占める中核。"
+  },
+  {
+    "id": "live_b2b_10",
+    "phase": "hop1",
+    "domains": ["siemens-healthineers.com", "siemens.com", "siemens.com", "siemens.com", "siemens-healthineers.com", "siemens-healthineers.com", "siemens-healthineers.com"],
+    "summary": "Siemens Healthineers AG official reports: HQ Erlangen, Germany; core segments Imaging, Diagnostics, Varian, and Advanced Therapies; majority shareholder Siemens AG."
+  },
+  {
+    "id": "live_b2b_11",
+    "phase": "hop1",
+    "domains": ["bydglobal.com", "hkexnews.hk", "bydglobal.com", "12365auto.com", "sfccn.com", "hkexnews.hk", "cninfo.com.cn"],
+    "summary": "比亚迪（002594 / 01211.HK）港交所及巨潮法定年报：总营收持续攀升（2024年约7,771亿元），汽车及相关产品占总营收约80%，另一主营为手机部件及组装，海外本地化工厂与出口高速增长。"
+  }
+]

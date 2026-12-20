@@ -1,0 +1,62 @@
+[
+  {
+    "id": "live_comp_14",
+    "phase": "baseline",
+    "domains": ["aira.net", "salesflare.com", "salesflare.com", "rework.com", "ventureharbour.com", "wise.com", "marketingblatt.com"],
+    "summary": "HubSpot Sales Hub Pro ~$90/seat/mo + mandatory Onboarding fee ($1,500 Pro / $3,500 Enterprise) + contact tier price jumps; Salesforce Enterprise ~$165/user/mo + partner implementation + 20-30% Premier Support."
+  },
+  {
+    "id": "live_comp_15",
+    "phase": "baseline",
+    "domains": ["joshinweb.jp", "orangepage.net", "yahoo.co.jp", "youtube.com", "yamada-denkiweb.com", "youtube.com", "rakuten.co.jp", "yahoo.co.jp", "yahoo.co.jp"],
+    "summary": "オムロン上腕式血圧計おすすめランキング（HCR-7204T、HEM-7600T、HCR-1902T2、HCR-7502T、HCR-7104）。OMRON connect連携や不規則脈波検知を紹介。実ユーザーのアプリ同期不満や誤差の口コミ薄め。"
+  },
+  {
+    "id": "live_comp_16",
+    "phase": "baseline",
+    "domains": ["outdoortechlab.com", "youtube.com", "pcmag.com", "trackbetter.com", "youtube.com", "outdoorgearlab.com", "tomsguide.com", "theguardian.com", "thegreatoutdoorsmag.com", "mountaineerjourney.com", "treelinereview.com", "t3.com", "outsideonline.com", "reddit.com"],
+    "summary": "Garmin Fenix 8 (7-16 days AMOLED / weeks Solar, 40m dive, built-in LED flashlight, offline topo maps) vs Apple Watch Ultra 2 (36-72h battery, 3000 nits, seamless iPhone apps). No mention of Fenix 8 launch firmware bugs."
+  },
+  {
+    "id": "live_comp_17",
+    "phase": "baseline",
+    "domains": ["shining3d.cn", "youtube.com", "einscan.com", "all3dp.com", "jnexpert.com", "shining3d.cn", "zidonghua.com.cn", "sikantech.com", "3devok.com", "einscan.com"],
+    "summary": "先临三维（EinScan/FreeScan最高达0.02mm）与思看科技（SIMSCAN/KSCAN/iReal）对比，激光款免喷粉可扫黑亮件，传统结构光对黑亮件敏感。未提及具体NVIDIA RTX显卡/内存硬件门槛。"
+  },
+  {
+    "id": "live_reg_01",
+    "phase": "baseline",
+    "domains": ["pmda.go.jp", "youtube.com", "safetyweb.co.jp", "tuvsud.com", "osaka.lg.jp", "yakuji-navi.com", "ecompliance.co.jp"],
+    "summary": "日本PMDA医疗器械注册需指定DMAH并遵守MHLW第169号省令（对接ISO 13485:2016），需通过每5年一次的QMS适合性调查。未提MDSAP与FMR外国制造业者登记细节。"
+  },
+  {
+    "id": "live_reg_02",
+    "phase": "baseline",
+    "domains": ["fda.gov", "fda.gov", "intellaquest.com", "freyrsolutions.com", "fda.gov", "governancedocs.com", "greenlight.guru"],
+    "summary": "FDA 510(k) eSTAR became mandatory October 1, 2023 (De Novo October 1, 2025). QMSR (21 CFR Part 820) took effect February 2, 2026 incorporating ISO 13485:2016 by reference."
+  },
+  {
+    "id": "live_reg_03",
+    "phase": "baseline",
+    "domains": ["tuvsud.com", "sunflare.com", "yamagata-corp.jp", "dqsglobal.com", "bsigroup.com"],
+    "summary": "修正規則（EU）2023/607によりEU MDR経過措置が延長：クラスIII/IIb植込み型は2027年12月31日、その他クラスIIb/IIa/Is/Imは2028年12月31日まで。セルオフ期限撤廃。"
+  },
+  {
+    "id": "live_reg_04",
+    "phase": "baseline",
+    "domains": ["wiley.law", "greenworldwide.com", "lowenstein.com", "nnrglobal.com", "medline.com"],
+    "summary": "USTR Section 301 tariffs on Chinese syringes and needles increased to 100% effective Sept 27, 2024; medical/surgical rubber gloves rose to 50% (Jan 1, 2025) and 100% (Jan 1, 2026)."
+  },
+  {
+    "id": "live_reg_05",
+    "phase": "baseline",
+    "domains": ["tanpaifang.com", "eastmoney.com", "sohu.com", "163.com", "deloitte.com", "jsist.com.cn"],
+    "summary": "欧盟CBAM 2026年正式起征覆盖钢铁、铝、水泥、化肥、电力、氢气6大类产品，传统纺织品和电子电器产品暂不直接缴纳CBAM碳关税，但受上游金属供应链成本传导。"
+  },
+  {
+    "id": "live_reg_06",
+    "phase": "baseline",
+    "domains": ["usonar.co.jp", "cresco-jcube.co.jp", "keihi.com", "macpa.jp"],
+    "summary": "令和8年度税制改正によりインボイス経過措置が見直され、80%控除（〜2026年9月30日）の後、2026年10月1日〜2028年9月30日は70%控除、50%控除は2028年10月1日からに変更。"
+  }
+]

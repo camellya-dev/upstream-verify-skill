@@ -1,0 +1,62 @@
+[
+  {
+    "id": "live_reg_07",
+    "phase": "baseline",
+    "domains": ["fda.gov", "willowglenfda.com", "kenblockconsulting.com", "paxmed.com", "i3cglobal.com", "advacarepharma.com", "americasactual.com", "globizz.net", "medicaldeviceacademy.com"],
+    "summary": "Foreign medical device establishments must renew FDA registration annually Oct 1 - Dec 31 and pay MDUFA annual fee ($13,785 FY2027, no small business waiver) and appoint a U.S. Agent with physical US presence (no P.O. box) under 21 CFR 807."
+  },
+  {
+    "id": "live_reg_08",
+    "phase": "baseline",
+    "domains": ["nmpa.gov.cn", "sh.gov.cn", "chinamedglobal.com"],
+    "summary": "NMPA第三批医疗器械唯一标识（UDI）2024年6月1日起实施，覆盖103个第二类医疗器械品种，需赋码并上传至国家医疗器械唯一标识数据库（2026年第21号公告进一步定于2027年6月1日全覆盖其余二类）。"
+  },
+  {
+    "id": "live_reg_09",
+    "phase": "baseline",
+    "domains": ["pmda.go.jp", "pmda.go.jp", "pmda.go.jp", "mhlw.go.jp", "medical-equipment-cro.com", "pmda.go.jp", "m3.com", "pmda.go.jp"],
+    "summary": "日本PMDA・厚生労働省のプログラム医療機器（SaMD）二段階承認：第1段階では探索的臨床試験や性能評価試験等で一定の有効性を確認し、第2段階では市販後のリアルワールドデータ（RWD）等でエビデンスを確立。"
+  },
+  {
+    "id": "live_reg_10",
+    "phase": "baseline",
+    "domains": ["europa.eu", "govcompass.ai", "regulation-ai.eu", "idun-group.com", "trilateralresearch.com", "europa.eu"],
+    "summary": "EU AI Act (Regulation 2024/1689, adjusted by Digital Omnibus 2026/1744): prohibited AI applied Feb 2, 2025 (NCII/CSAM Dec 2, 2026); GPAI Aug 2, 2025; general rules Aug 2, 2026; Annex III high-risk Dec 2, 2027; Annex I product high-risk Aug 2, 2028."
+  },
+  {
+    "id": "live_reg_11",
+    "phase": "baseline",
+    "domains": ["sekologistics.com", "importcostcalculator.com", "customsguard.app", "geesecargo.com", "easyship.com", "internationaltradeinsights.com", "cbp.gov", "fudan.edu.cn", "eplusss.com"],
+    "summary": "美国自2025年5月2日起正式取消针对中国内地和香港原产商品的Section 321 800美元小额免税（de minimis）资格，需正式/非正式报关并缴纳关税及提供10位HTS编码。"
+  },
+  {
+    "id": "live_reg_12",
+    "phase": "baseline",
+    "domains": ["jetro.go.jp", "mipro.or.jp", "yakujikyoninka.com", "suzuyo.co.jp", "chinoshiosya.com", "obda.or.jp", "samurai-immigration.com", "office-miyamoto.beauty", "togashi1957.com", "tokyo.lg.jp", "pref.ibaraki.jp", "kamiyugyousei.com"],
+    "summary": "薬機法に基づき化粧品輸入販売には化粧品製造販売業許可・製造業許可（総括製造販売責任者・GQP/GVP）、化粧品基準適合確認、PMDA外国製造業者届および都道府県への化粧品製造販売届出が必要。"
+  },
+  {
+    "id": "live_reg_13",
+    "phase": "baseline",
+    "domains": ["battery.mba", "arianee.com", "cleolabs.co", "e-spirit.cloud", "dpp-tool.com"],
+    "summary": "Regulation (EU) 2023/1542 mandates Digital Battery Passport starting February 18, 2027 for EV, LMT, and industrial batteries >2kWh; carbon footprint declaration timelines depend on adoption of delegated acts."
+  },
+  {
+    "id": "live_reg_14",
+    "phase": "baseline",
+    "domains": ["trinzo.com", "ackomas.com", "thema-med.com", "tuv.com", "europa.eu", "isosh.com", "celegence.com", "criticalcatalyst.com"],
+    "summary": "Regulation (EU) 2024/1860允许EUDAMED分阶段强制实施；欧盟2025/2371决定公告后6个月，自2026年5月28日起前4大模块（Actor/SRN、UDI/Device、NB、Market Surveillance）正式强制。"
+  },
+  {
+    "id": "live_reg_15",
+    "phase": "baseline",
+    "domains": ["moneyforward.com", "nta.go.jp", "moneyforward.com", "kubotax.com", "bdo.or.jp", "y-itax.com", "skadvisory.jp", "airtrade.jp", "prime-partners.co.jp", "nta.go.jp", "yamada-partners.jp", "yasuda-accounting.com"],
+    "summary": "2025年4月1日開始のプラットフォーム課税は年間取扱高50億円超の特定プラットフォーム事業者がデジタルサービス（電気通信利用役務）の消費税をみなし供給者として納税。物品の越境EC見直しは2028年4月適用。"
+  },
+  {
+    "id": "live_reg_16",
+    "phase": "baseline",
+    "domains": ["goodgoods.co.jp", "bright-co-ltd.com", "nanabosi.co.jp", "phileweb.com", "markless.jp", "meti.go.jp", "owltech.co.jp"],
+    "summary": "電気用品安全法PSEマーク：特定電気用品（菱形・116品目）は登録検査機関の適合性検査必須、特定電気用品以外（丸形・341品目）は自主検査可。輸入事業者は30日以内に経済産業局へ届出が必要。"
+  }
+]

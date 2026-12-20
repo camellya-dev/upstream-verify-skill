@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets & temp scratch
+.env
+.env.*
+*.log
+tmp/
+
+# Raw scraped third-party HTML body cache (regenerate via benchmark/run_live_html_audit.py)
+benchmark/results/live_html_cache.json
+

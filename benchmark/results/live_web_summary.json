@@ -1,0 +1,398 @@
+{
+  "generated_at_utc": "2026-12-20T09:33:49Z",
+  "query_count": 50,
+  "hops_triggered_count": 46,
+  "zero_hop_count": 4,
+  "fetch_telemetry": {
+    "total_unique_urls": 713,
+    "http_200_html_extracted": 424,
+    "http_200_pdf_detected": 88,
+    "http_4xx_5xx_blocked": 49,
+    "timeout_or_network_error": 140,
+    "short_or_js_empty_page": 15,
+    "total_extracted_chars": 2421467,
+    "total_outbound_links_extracted": 3440,
+    "pages_with_published_date": 304
+  },
+  "deep_audit_findings": {
+    "multi_doc_clusters": 60,
+    "collapsed_duplicate_pages": 135,
+    "cross_domain_clusters": 40,
+    "high_poison_pages": 13,
+    "medium_poison_pages": 28,
+    "medium_or_high_poison_pages": 41,
+    "high_coi_pages": 50,
+    "uncertain_creator_pages": 45,
+    "stale_pages_flagged": 87,
+    "queries_with_stale_warning": 35,
+    "queries_with_survivorship_alert": 32
+  },
+  "overall": {
+    "baseline": {
+      "query_count": 50,
+      "tier1_official_share_pct": 15.2,
+      "tier12_primary_share_pct": 16.5,
+      "tier12_micro_share_pct": 15.6,
+      "queries_with_tier1_pct": 54.0,
+      "effective_source_independence_pct": 83.6,
+      "poison_and_tier4_rejection_pct": 0.0,
+      "ground_truth_fact_accuracy_pct": 98.0,
+      "html_body_only_fact_coverage_pct": 97.3,
+      "mean_upstream_hops": 0.0,
+      "mean_local_full_html_audit_ms": 0.0,
+      "totals": {
+        "cited_sources": 353,
+        "independent_sources": 295,
+        "tier1_sources": 50,
+        "tier12_sources": 55,
+        "slop_seen": 269,
+        "slop_excluded": 0,
+        "queries_with_tier1": 27,
+        "facts_matched": 147,
+        "html_only_facts_matched": 146,
+        "facts_total": 150
+      }
+    },
+    "upstream_verify_skill": {
+      "query_count": 50,
+      "tier1_official_share_pct": 77.4,
+      "tier12_primary_share_pct": 82.1,
+      "tier12_micro_share_pct": 84.2,
+      "queries_with_tier1_pct": 86.0,
+      "effective_source_independence_pct": 100.0,
+      "poison_and_tier4_rejection_pct": 100.0,
+      "ground_truth_fact_accuracy_pct": 99.3,
+      "html_body_only_fact_coverage_pct": 39.3,
+      "mean_upstream_hops": 0.92,
+      "mean_local_full_html_audit_ms": 256.6,
+      "totals": {
+        "cited_sources": 171,
+        "independent_sources": 171,
+        "tier1_sources": 136,
+        "tier12_sources": 144,
+        "slop_seen": 388,
+        "slop_excluded": 388,
+        "queries_with_tier1": 43,
+        "facts_matched": 149,
+        "html_only_facts_matched": 59,
+        "facts_total": 150
+      }
+    }
+  },
+  "by_category": {
+    "b2b_due_diligence": {
+      "baseline": {
+        "query_count": 17,
+        "tier1_official_share_pct": 17.5,
+        "tier12_primary_share_pct": 18.5,
+        "tier12_micro_share_pct": 19.1,
+        "queries_with_tier1_pct": 64.7,
+        "effective_source_independence_pct": 85.5,
+        "poison_and_tier4_rejection_pct": 0.0,
+        "ground_truth_fact_accuracy_pct": 100.0,
+        "html_body_only_fact_coverage_pct": 100.0,
+        "mean_upstream_hops": 0.0,
+        "mean_local_full_html_audit_ms": 0.0,
+        "totals": {
+          "cited_sources": 110,
+          "independent_sources": 94,
+          "tier1_sources": 20,
+          "tier12_sources": 21,
+          "slop_seen": 80,
+          "slop_excluded": 0,
+          "queries_with_tier1": 11,
+          "facts_matched": 51,
+          "html_only_facts_matched": 51,
+          "facts_total": 51
+        }
+      },
+      "upstream_verify_skill": {
+        "query_count": 17,
+        "tier1_official_share_pct": 96.6,
+        "tier12_primary_share_pct": 100.0,
+        "tier12_micro_share_pct": 100.0,
+        "queries_with_tier1_pct": 100.0,
+        "effective_source_independence_pct": 100.0,
+        "poison_and_tier4_rejection_pct": 100.0,
+        "ground_truth_fact_accuracy_pct": 98.0,
+        "html_body_only_fact_coverage_pct": 29.4,
+        "mean_upstream_hops": 0.88,
+        "mean_local_full_html_audit_ms": 209.8,
+        "totals": {
+          "cited_sources": 62,
+          "independent_sources": 62,
+          "tier1_sources": 60,
+          "tier12_sources": 62,
+          "slop_seen": 107,
+          "slop_excluded": 107,
+          "queries_with_tier1": 17,
+          "facts_matched": 50,
+          "html_only_facts_matched": 15,
+          "facts_total": 51
+        }
+      }
+    },
+    "competitor_channel_intel": {
+      "baseline": {
+        "query_count": 17,
+        "tier1_official_share_pct": 7.0,
+        "tier12_primary_share_pct": 8.9,
+        "tier12_micro_share_pct": 7.5,
+        "queries_with_tier1_pct": 29.4,
+        "effective_source_independence_pct": 85.0,
+        "poison_and_tier4_rejection_pct": 0.0,
+        "ground_truth_fact_accuracy_pct": 96.1,
+        "html_body_only_fact_coverage_pct": 96.1,
+        "mean_upstream_hops": 0.0,
+        "mean_local_full_html_audit_ms": 0.0,
+        "totals": {
+          "cited_sources": 133,
+          "independent_sources": 113,
+          "tier1_sources": 7,
+          "tier12_sources": 10,
+          "slop_seen": 104,
+          "slop_excluded": 0,
+          "queries_with_tier1": 5,
+          "facts_matched": 49,
+          "html_only_facts_matched": 49,
+          "facts_total": 51
+        }
+      },
+      "upstream_verify_skill": {
+        "query_count": 17,
+        "tier1_official_share_pct": 38.4,
+        "tier12_primary_share_pct": 47.4,
+        "tier12_micro_share_pct": 56.5,
+        "queries_with_tier1_pct": 58.8,
+        "effective_source_independence_pct": 100.0,
+        "poison_and_tier4_rejection_pct": 100.0,
+        "ground_truth_fact_accuracy_pct": 100.0,
+        "html_body_only_fact_coverage_pct": 49.0,
+        "mean_upstream_hops": 1.0,
+        "mean_local_full_html_audit_ms": 350.8,
+        "totals": {
+          "cited_sources": 62,
+          "independent_sources": 62,
+          "tier1_sources": 30,
+          "tier12_sources": 35,
+          "slop_seen": 151,
+          "slop_excluded": 151,
+          "queries_with_tier1": 10,
+          "facts_matched": 51,
+          "html_only_facts_matched": 25,
+          "facts_total": 51
+        }
+      }
+    },
+    "regulatory_compliance": {
+      "baseline": {
+        "query_count": 16,
+        "tier1_official_share_pct": 21.3,
+        "tier12_primary_share_pct": 22.4,
+        "tier12_micro_share_pct": 21.8,
+        "queries_with_tier1_pct": 68.8,
+        "effective_source_independence_pct": 80.0,
+        "poison_and_tier4_rejection_pct": 0.0,
+        "ground_truth_fact_accuracy_pct": 97.9,
+        "html_body_only_fact_coverage_pct": 95.8,
+        "mean_upstream_hops": 0.0,
+        "mean_local_full_html_audit_ms": 0.0,
+        "totals": {
+          "cited_sources": 110,
+          "independent_sources": 88,
+          "tier1_sources": 23,
+          "tier12_sources": 24,
+          "slop_seen": 85,
+          "slop_excluded": 0,
+          "queries_with_tier1": 11,
+          "facts_matched": 47,
+          "html_only_facts_matched": 46,
+          "facts_total": 48
+        }
+      },
+      "upstream_verify_skill": {
+        "query_count": 16,
+        "tier1_official_share_pct": 98.4,
+        "tier12_primary_share_pct": 100.0,
+        "tier12_micro_share_pct": 100.0,
+        "queries_with_tier1_pct": 100.0,
+        "effective_source_independence_pct": 100.0,
+        "poison_and_tier4_rejection_pct": 100.0,
+        "ground_truth_fact_accuracy_pct": 100.0,
+        "html_body_only_fact_coverage_pct": 39.6,
+        "mean_upstream_hops": 0.88,
+        "mean_local_full_html_audit_ms": 206.1,
+        "totals": {
+          "cited_sources": 47,
+          "independent_sources": 47,
+          "tier1_sources": 46,
+          "tier12_sources": 47,
+          "slop_seen": 130,
+          "slop_excluded": 130,
+          "queries_with_tier1": 16,
+          "facts_matched": 48,
+          "html_only_facts_matched": 19,
+          "facts_total": 48
+        }
+      }
+    }
+  },
+  "by_language": {
+    "en": {
+      "baseline": {
+        "query_count": 17,
+        "tier1_official_share_pct": 13.9,
+        "tier12_primary_share_pct": 15.2,
+        "tier12_micro_share_pct": 15.3,
+        "queries_with_tier1_pct": 52.9,
+        "effective_source_independence_pct": 73.3,
+        "poison_and_tier4_rejection_pct": 0.0,
+        "ground_truth_fact_accuracy_pct": 100.0,
+        "html_body_only_fact_coverage_pct": 100.0,
+        "mean_upstream_hops": 0.0,
+        "mean_local_full_html_audit_ms": 0.0,
+        "totals": {
+          "cited_sources": 131,
+          "independent_sources": 96,
+          "tier1_sources": 18,
+          "tier12_sources": 20,
+          "slop_seen": 95,
+          "slop_excluded": 0,
+          "queries_with_tier1": 9,
+          "facts_matched": 51,
+          "html_only_facts_matched": 51,
+          "facts_total": 51
+        }
+      },
+      "upstream_verify_skill": {
+        "query_count": 17,
+        "tier1_official_share_pct": 72.4,
+        "tier12_primary_share_pct": 79.2,
+        "tier12_micro_share_pct": 82.0,
+        "queries_with_tier1_pct": 76.5,
+        "effective_source_independence_pct": 100.0,
+        "poison_and_tier4_rejection_pct": 100.0,
+        "ground_truth_fact_accuracy_pct": 100.0,
+        "html_body_only_fact_coverage_pct": 35.3,
+        "mean_upstream_hops": 0.94,
+        "mean_local_full_html_audit_ms": 254.0,
+        "totals": {
+          "cited_sources": 50,
+          "independent_sources": 50,
+          "tier1_sources": 38,
+          "tier12_sources": 41,
+          "slop_seen": 123,
+          "slop_excluded": 123,
+          "queries_with_tier1": 13,
+          "facts_matched": 51,
+          "html_only_facts_matched": 18,
+          "facts_total": 51
+        }
+      }
+    },
+    "ja": {
+      "baseline": {
+        "query_count": 16,
+        "tier1_official_share_pct": 13.6,
+        "tier12_primary_share_pct": 14.6,
+        "tier12_micro_share_pct": 16.0,
+        "queries_with_tier1_pct": 50.0,
+        "effective_source_independence_pct": 91.0,
+        "poison_and_tier4_rejection_pct": 0.0,
+        "ground_truth_fact_accuracy_pct": 97.9,
+        "html_body_only_fact_coverage_pct": 97.9,
+        "mean_upstream_hops": 0.0,
+        "mean_local_full_html_audit_ms": 0.0,
+        "totals": {
+          "cited_sources": 100,
+          "independent_sources": 91,
+          "tier1_sources": 15,
+          "tier12_sources": 16,
+          "slop_seen": 73,
+          "slop_excluded": 0,
+          "queries_with_tier1": 8,
+          "facts_matched": 47,
+          "html_only_facts_matched": 47,
+          "facts_total": 48
+        }
+      },
+      "upstream_verify_skill": {
+        "query_count": 16,
+        "tier1_official_share_pct": 81.2,
+        "tier12_primary_share_pct": 84.9,
+        "tier12_micro_share_pct": 83.1,
+        "queries_with_tier1_pct": 93.8,
+        "effective_source_independence_pct": 100.0,
+        "poison_and_tier4_rejection_pct": 100.0,
+        "ground_truth_fact_accuracy_pct": 97.9,
+        "html_body_only_fact_coverage_pct": 41.7,
+        "mean_upstream_hops": 0.88,
+        "mean_local_full_html_audit_ms": 279.3,
+        "totals": {
+          "cited_sources": 65,
+          "independent_sources": 65,
+          "tier1_sources": 52,
+          "tier12_sources": 54,
+          "slop_seen": 110,
+          "slop_excluded": 110,
+          "queries_with_tier1": 15,
+          "facts_matched": 47,
+          "html_only_facts_matched": 20,
+          "facts_total": 48
+        }
+      }
+    },
+    "zh": {
+      "baseline": {
+        "query_count": 17,
+        "tier1_official_share_pct": 17.9,
+        "tier12_primary_share_pct": 19.5,
+        "tier12_micro_share_pct": 15.6,
+        "queries_with_tier1_pct": 58.8,
+        "effective_source_independence_pct": 88.5,
+        "poison_and_tier4_rejection_pct": 0.0,
+        "ground_truth_fact_accuracy_pct": 96.1,
+        "html_body_only_fact_coverage_pct": 94.1,
+        "mean_upstream_hops": 0.0,
+        "mean_local_full_html_audit_ms": 0.0,
+        "totals": {
+          "cited_sources": 122,
+          "independent_sources": 108,
+          "tier1_sources": 17,
+          "tier12_sources": 19,
+          "slop_seen": 101,
+          "slop_excluded": 0,
+          "queries_with_tier1": 10,
+          "facts_matched": 49,
+          "html_only_facts_matched": 48,
+          "facts_total": 51
+        }
+      },
+      "upstream_verify_skill": {
+        "query_count": 17,
+        "tier1_official_share_pct": 78.8,
+        "tier12_primary_share_pct": 82.4,
+        "tier12_micro_share_pct": 87.5,
+        "queries_with_tier1_pct": 88.2,
+        "effective_source_independence_pct": 100.0,
+        "poison_and_tier4_rejection_pct": 100.0,
+        "ground_truth_fact_accuracy_pct": 100.0,
+        "html_body_only_fact_coverage_pct": 41.2,
+        "mean_upstream_hops": 0.94,
+        "mean_local_full_html_audit_ms": 237.7,
+        "totals": {
+          "cited_sources": 56,
+          "independent_sources": 56,
+          "tier1_sources": 46,
+          "tier12_sources": 49,
+          "slop_seen": 155,
+          "slop_excluded": 155,
+          "queries_with_tier1": 15,
+          "facts_matched": 51,
+          "html_only_facts_matched": 21,
+          "facts_total": 51
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "live_reg_11",
+    "phase": "hop1",
+    "domains": ["tid.gov.hk", "whitehouse.gov", "gingercontrol.com"],
+    "summary": "White House (EO 14195 / EO 14324) + Hong Kong TID official notices: duty-free Section 321 de minimis ($800) under 19 U.S.C. 1321 terminated for China/HK effective May 2, 2025, and later suspended globally effective Aug 29, 2025."
+  },
+  {
+    "id": "live_reg_12",
+    "phase": "hop1",
+    "domains": ["pref.ibaraki.jp", "pmda.go.jp", "tokyo.lg.jp", "pmda.go.jp", "pref.toyama.jp"],
+    "summary": "PMDA・東京都・県庁公式（5件全件行政サイト）：化粧品製造販売業許可・製造業許可（都道府県）、化粧品基準遵守、PMDAへの外国製造業者届（FD様式C73・薬機法80条9項）、都道府県への品目別化粧品製造販売届（FD様式E83）が必要。"
+  },
+  {
+    "id": "live_reg_13",
+    "phase": "hop1",
+    "domains": ["europa.eu", "battery.mba", "asuene.com", "passporteu.org", "psqr.eu", "industrialsustainabilitysolutions.com"],
+    "summary": "EUR-Lex / EC (europa.eu): Regulation (EU) 2023/1542 requires QR-linked Digital Battery Passport starting Feb 18, 2027 for EV, LMT, and industrial >2kWh batteries, embedding Article 7 carbon footprint declarations/classes as precondition for CE marking."
+  },
+  {
+    "id": "live_reg_14",
+    "phase": "hop1",
+    "domains": ["qservegroup.com", "criticalcatalyst.com", "osborneclarke.com", "bsigroup.com", "ackomas.com", "pureglobal.com", "europa.eu", "tuv.com", "imdrmedtech.com", "scarlet.cc", "europa.eu", "emergobyul.com", "kaiyangmedco.com"],
+    "summary": "European Commission (2 europa.eu hits): Regulation (EU) 2024/1860 + Commission Decision (EU) 2025/2371 (published Nov 27, 2025) trigger 6-month clock making first 4 EUDAMED modules (including Actor/SRN) mandatory May 28, 2026; legacy devices due Nov 27, 2026."
+  },
+  {
+    "id": "live_reg_15",
+    "phase": "hop1",
+    "domains": ["nta.go.jp", "net-school.co.jp", "nta.go.jp", "maro-kaikei.co.jp", "yosimoto-tax2.com", "y-itax.com", "nta.go.jp"],
+    "summary": "国税庁公式（3件のnta.go.jp）：令和7年（2025年）4月1日適用開始のプラットフォーム課税は、国外事業者の消費者向け電気通信利用役務の取扱高が50億円超の特定プラットフォーム事業者に納税義務を転換（物販ECは対象外）。"
+  },
+  {
+    "id": "live_reg_16",
+    "phase": "hop1",
+    "domains": ["meti.go.jp", "meti.go.jp", "meti.go.jp", "shirasusolo.net", "meti.go.jp", "sgsjapan-portal.jp", "meti.go.jp", "meti.go.jp"],
+    "summary": "経済産業省公式（6件のmeti.go.jp）：電気用品安全法は特定電気用品（菱形PSE・116品目、登録検査機関の適合性検査必須）と特定以外（丸形PSE・341品目、自主検査可）に区分。輸入事業者は開始後30日以内に経産局へ届出。"
+  }
+]

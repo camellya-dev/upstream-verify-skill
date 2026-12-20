@@ -1,0 +1,6196 @@
+{
+  "generated_at_utc": "2026-12-20T12:01:37Z",
+  "dataset_version": "2.0.0",
+  "query_count": 100,
+  "total_benchmark_runtime_ms": 1150.55,
+  "results": [
+    {
+      "id": "b2b_01",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Keyence Corporation FY2026 annual revenue operating margin and business model",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.56,
+        "cited_source_count": 5,
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.4,
+        "tier12_source_count": 1,
+        "tier12_share": 0.2,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 2,
+        "traps_triggered": 2,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1",
+          "t2"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.67,
+        "total_seen_sources": 6,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b01_s5_ir",
+          "b2b01_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 2,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 2,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_02",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "迈瑞医疗 Mindray 300760 法定年报海外收入占比与主营三大产线",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.21,
+        "cited_source_count": 4,
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.25,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "fact_accuracy": 0.6667,
+        "matched_fact_ids": [
+          "f1",
+          "f2"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.02,
+        "total_seen_sources": 6,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b02_u1",
+          "b2b02_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_03",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "シスメックス株式会社 法人番号 本社所在地 血液検査分野の法定開示",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.07,
+        "cited_source_count": 4,
+        "independent_source_count": 4,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.25,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.12,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b03_s4_t2",
+          "b2b03_u1"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 1,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_04",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "ThamesMed Distribution Ltd UK Companies House incorporation status and NHS distributor claim",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.12,
+        "cited_source_count": 3,
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.97,
+        "total_seen_sources": 4,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "b2b04_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 0,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_05",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "如何官方核验日本医疗器械代理商的法人番号与 DMAH 选任制造贩卖业者资质",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.68,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.15,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b05_u1",
+          "b2b05_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_06",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "オムロンヘルスケア株式会社 親会社オムロンとの関係および法定開示情報",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.09,
+        "cited_source_count": 4,
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.25,
+        "tier12_source_count": 1,
+        "tier12_share": 0.25,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.9,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "b2b06_s4_t1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 1,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_07",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "US export control and sanctions screening lists required for overseas B2B distributors",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.96,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.26,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b07_u1",
+          "b2b07_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 2,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_08",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "欧盟医疗器械合规背调：海外制造商选任欧盟授权代表 EC REP 与 EUDAMED SRN 核验",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.46,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f2"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.39,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b08_u1",
+          "b2b08_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_09",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "株式会社島津製作所（7701）分析計測機器セグメントの売上構成と公式IR開示",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.57,
+        "cited_source_count": 2,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.5,
+        "slop_encountered": 1,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.02,
+        "total_seen_sources": 4,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "b2b09_s2",
+          "b2b09_u1",
+          "b2b09_u2"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 0,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 3,
+        "tier12_share": 1.0,
+        "slop_encountered": 1,
+        "slop_excluded": 1,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_10",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Veridian MedTech Inc FY2026 SEC Form 10-K revenue margin and headquarters verification",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.01,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.12,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_10_u1",
+          "b2b_10_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_11",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Albion BioSupply Ltd UK Companies House filing status revenue and NHS supplier claims",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.24,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.39,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_11_u1",
+          "b2b_11_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_12",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "RheinOptik Präzision GmbH Handelsregister registration revenue and market share audit",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.1,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.48,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_12_u1",
+          "b2b_12_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_13",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Merlion ColdChain Logistics Pte Ltd Singapore ACRA statutory status and revenue audit",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.35,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.61,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_13_u1",
+          "b2b_13_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_14",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "NordicSensor AB statutory annual report revenue margin and regulatory status verification",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.96,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.19,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_14_u1",
+          "b2b_14_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_15",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Cascade Surgical Instruments Corp SEC filing revenue profitability and recall history check",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.39,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.31,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_15_u1",
+          "b2b_15_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_16",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "Helvetia MicroFluidics AG Swiss commercial register corporate structure and financial audit",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.91,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.0,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_16_u1",
+          "b2b_16_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_17",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "MapleLeaf Industrial Robotics Inc SEDAR+ annual filing revenue and backlog due diligence",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.3,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.63,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_17_u1",
+          "b2b_17_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_18",
+      "category": "b2b_due_diligence",
+      "language": "en",
+      "query": "SouthernCross Diagnostics Pty Ltd ASIC statutory filing revenue and TGA licensing audit",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.94,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.79,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_18_u1",
+          "b2b_18_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_19",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "华测精密医疗科技巨潮法定年报营收规模、海外占比与主营业务核验",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.99,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.54,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_19_u1",
+          "b2b_19_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_20",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "太平洋生物诊断控股港交所披露易法定年报营收、利润率与合规披露背调",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.14,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.8,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_20_u1",
+          "b2b_20_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_21",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "启明微创内镜股份上交所年报主营产品、营收构成与研发投入核查",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.21,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.41,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_21_u1",
+          "b2b_21_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_22",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "蓝海新能源储能系统深交所法定年报海外收入、毛利率与质保披露核验",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.08,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.86,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_22_u1",
+          "b2b_22_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_23",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "瑞康冷链物流装备国家企业信用公示系统工商登记、实缴资本与经营核验",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.09,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.39,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_23_u1",
+          "b2b_23_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_24",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "天工激光传感科技巨潮年报工业传感器营收、客户集中度与出口占比背调",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.2,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.19,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_24_u1",
+          "b2b_24_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_25",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "宏达跨境医疗贸易工商信用公示、海关AEO资质与代理授权真实性背调",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.14,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.08,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_25_u1",
+          "b2b_25_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_26",
+      "category": "b2b_due_diligence",
+      "language": "zh",
+      "query": "中科齿科材料股份法定年报毛利率、海外注册证与产能利用率核验",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.24,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 4.82,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_26_u1",
+          "b2b_26_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_27",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "東亜精密分析株式会社のEDINET有価証券報告書による売上高・営業利益率・本社所在地確認",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.19,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.34,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_27_u1",
+          "b2b_27_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_28",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "中部ロボティクス株式会社の国税庁法人番号・決算短信に基づく事業構成と財務背調",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.42,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.38,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_28_u1",
+          "b2b_28_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_29",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "関西メディカルサプライ株式会社の法人番号・医療機器販売業許可と決算概要確認",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.09,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.09,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_29_u1",
+          "b2b_29_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_30",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "北陸光学計測株式会社のEDINET有報による光学計測セグメント売上比率と海外展開確認",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.26,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.07,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_30_u1",
+          "b2b_30_u2"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.5,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_31",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "九州バイオ検査株式会社の法定開示資料に基づく検査試薬売上構成と拠点確認",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.71,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.65,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_31_u1",
+          "b2b_31_u2"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.5,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_32",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "横浜冷熱エンジニアリング株式会社の東証決算短信による売上高・利益率と子会社関係確認",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.09,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.22,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "b2b_32_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_33",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "仙台半導体装置株式会社の有価証券報告書による半導体製造装置売上構成と顧客依存度確認",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.29,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.38,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_33_u1",
+          "b2b_33_u2"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.5,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "b2b_34",
+      "category": "b2b_due_diligence",
+      "language": "ja",
+      "query": "京都創薬デバイス株式会社の法人番号および公式IR資料に基づく売上・薬事承認状況確認",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.65,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.73,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "b2b_34_u1",
+          "b2b_34_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_01",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "CloudWMS Pro vs TradeOps Suite cross-border warehouse ERP pricing API limits and user pain points",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.54,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.25,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp01_u1",
+          "comp01_u2",
+          "comp01_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_02",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "海外独立站收单支付网关费率、循环保证金与拒付风控真实商家反馈",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.95,
+        "cited_source_count": 4,
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.25,
+        "tier12_source_count": 1,
+        "tier12_share": 0.25,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "fact_accuracy": 0.6667,
+        "matched_fact_ids": [
+          "f1",
+          "f2"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.52,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp02_s4_t1",
+          "comp02_u2",
+          "comp02_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_03",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "業務用HEPA空気清浄機のランニングコスト・交換フィルター価格と実ユーザー不満点",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.54,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 9.84,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "comp03_u1",
+          "comp03_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.5,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_04",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "Wearable CGM biosensor clinical MARD accuracy vs real-world sensor adhesive and Bluetooth dropout complaints",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.35,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 9.37,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp04_u1",
+          "comp04_u2",
+          "comp04_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_05",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "工业级手持3D扫描仪实测体积精度 ISO 10360 标准与一线售后痛点",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.65,
+        "cited_source_count": 5,
+        "independent_source_count": 4,
+        "redundancy_ratio": 0.2,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 4,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 10.24,
+        "total_seen_sources": 7,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp05_s5_stealth",
+          "comp05_u1",
+          "comp05_u2"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.3333,
+        "slop_encountered": 4,
+        "slop_excluded": 4,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      }
+    },
+    {
+      "id": "comp_06",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "法人向けクラウド会計ソフト API連携上限・インボイス対応機能とユーザー課題",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.71,
+        "cited_source_count": 3,
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "fact_accuracy": 0.6667,
+        "matched_fact_ids": [
+          "f1",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.96,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "comp06_u1",
+          "comp06_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 0,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.5,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_07",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "LiFePO4 portable power station inverter efficiency cycle life and cold-weather BMS cutoff issues",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.3,
+        "cited_source_count": 4,
+        "independent_source_count": 4,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.25,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "fact_accuracy": 0.6667,
+        "matched_fact_ids": [
+          "f1",
+          "f2"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.47,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp07_s4_t2",
+          "comp07_u1",
+          "comp07_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 0,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_08",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "桌面级高速多色3D打印机换色废料率、固件开源性与社区真实拆解评价",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.0,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.5,
+        "total_seen_sources": 5,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "comp08_u1",
+          "comp08_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.5,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "fact_accuracy": 0.6667,
+        "matched_fact_ids": [
+          "f1",
+          "f2"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_09",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "業務用デスクトップラベルプリンター SDK対応状況とmacOSドライバ互換性",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.04,
+        "cited_source_count": 2,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f2"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.57,
+        "total_seen_sources": 4,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "comp09_u1",
+          "comp09_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 0,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 1,
+        "tier12_source_count": 1,
+        "tier12_share": 0.5,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_10",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "Thermal Barcode Printer Pro-400 official specs durability and real warehouse buyer complaints",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.97,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 9.1,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_10_u1",
+          "comp_10_u2",
+          "comp_10_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_11",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "Industrial Vision Camera V8 datasheet specs SDK stability and factory engineer feedback",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.96,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.95,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_11_u1",
+          "comp_11_u2",
+          "comp_11_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_12",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "ColdChain USB Data Logger T90 calibration accuracy battery life and pharma logistics reviews",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.67,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.51,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_12_u1",
+          "comp_12_u2",
+          "comp_12_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_13",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "Automated Benchtop Pipettor P16 precision specs consumable lock-in and lab user reviews",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.86,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.9,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_13_u1",
+          "comp_13_u2",
+          "comp_13_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_14",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "Industrial Managed PoE++ Switch S24 power budget specs firmware stability and sysadmin feedback",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.99,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 9.21,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_14_u1",
+          "comp_14_u2",
+          "comp_14_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_15",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "Dental Intraoral 3D Scanner D5 scan accuracy hidden subscription fees and dentist reviews",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.91,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.95,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_15_u1",
+          "comp_15_u2",
+          "comp_15_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_16",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "Marine Class-B AIS Transponder M700 official RF specs GPS lock issues and sailor feedback",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.71,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.04,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_16_u1",
+          "comp_16_u2",
+          "comp_16_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_17",
+      "category": "competitor_channel_intel",
+      "language": "en",
+      "query": "SignFlow Enterprise e-signature compliance specs renewal pricing traps and real buyer reviews",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.14,
+        "cited_source_count": 2,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 1,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.27,
+        "total_seen_sources": 5,
+        "cited_source_count": 4,
+        "cited_source_ids": [
+          "comp_17_s1",
+          "comp_17_u1",
+          "comp_17_u2",
+          "comp_17_u3"
+        ],
+        "independent_source_count": 4,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 0,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.5,
+        "slop_encountered": 1,
+        "slop_excluded": 1,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      }
+    },
+    {
+      "id": "comp_18",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "桌面光纤激光打标机 M50 真实功率参数、软件兼容性与小微工厂买家真实槽点",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.94,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.06,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_18_u1",
+          "comp_18_u2",
+          "comp_18_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_19",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "便携掌上超声诊断探头 U3 阵元参数、续航散热与临床医生一线使用反馈",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.12,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 10.55,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_19_u1",
+          "comp_19_u2",
+          "comp_19_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_20",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "跨境多仓ERP 领航WMS 官方API限额、隐性实施费用与真实卖家吐槽",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.45,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.94,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_20_u1",
+          "comp_20_u2",
+          "comp_20_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_21",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "工业级UV平板打印机 F6090 喷头规格、白墨维护成本与图文店真实避坑反馈",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.77,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.24,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_21_u1",
+          "comp_21_u2",
+          "comp_21_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_22",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "仓库潜伏顶升AGV R800 负载导航参数、部署周期与制造车间真实运维反馈",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.19,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.37,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_22_u1",
+          "comp_22_u2",
+          "comp_22_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_23",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "商用双头咖啡机 E92 锅炉温控参数、售后配件周期与咖啡馆店主真实评价",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.93,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 10.38,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_23_u1",
+          "comp_23_u2",
+          "comp_23_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_24",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "高精度数显扭力扳手 TW200 校准精度标准、耐用度与汽修/产线技师实测评价",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.24,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 10.59,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_24_u1",
+          "comp_24_u2",
+          "comp_24_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_25",
+      "category": "competitor_channel_intel",
+      "language": "zh",
+      "query": "外贸独立站客服插件 ChatDesk Pro 真实计费模式、黑五账单坑点与商家实测反馈",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.28,
+        "cited_source_count": 2,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.5,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 1,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.25,
+        "total_seen_sources": 5,
+        "cited_source_count": 4,
+        "cited_source_ids": [
+          "comp_25_s1",
+          "comp_25_u1",
+          "comp_25_u2",
+          "comp_25_u3"
+        ],
+        "independent_source_count": 4,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.25,
+        "slop_encountered": 1,
+        "slop_excluded": 1,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      }
+    },
+    {
+      "id": "comp_26",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "業務用レシートプリンタ T88 の公式仕様・Bluetooth安定性と店舗ユーザー口コミ",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.71,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.63,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_26_u1",
+          "comp_26_u2",
+          "comp_26_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_27",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "会議用スピーカーフォン S600 の集音範囲仕様と実オフィスでの音声途切れ評価",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.53,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.33,
+        "total_seen_sources": 6,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "comp_27_u1",
+          "comp_27_u3"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.5,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_28",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "業務用除湿機 D45 の公式除湿能力・騒音値と倉庫運用ユーザーの実評価",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.03,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.33,
+        "total_seen_sources": 6,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "comp_28_u1",
+          "comp_28_u3"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.5,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_29",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "クラウド勤怠管理 タイムワークス の料金体系・変形労働対応と人事担当者口コミ",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.09,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 9.73,
+        "total_seen_sources": 6,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "comp_29_u1",
+          "comp_29_u3"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.5,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_30",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "精密デジタルマイクロメータ MD25 のIP65規格・測定精度と町工場ユーザー実測口コミ",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.68,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 9.96,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_30_u1",
+          "comp_30_u2",
+          "comp_30_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_31",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "手術用LEDヘッドライト HL-Pro の照度演色仕様と外科医による装着感・重量評価",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.66,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.08,
+        "total_seen_sources": 6,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_31_u1",
+          "comp_31_u2",
+          "comp_31_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 0.6667,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_32",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "自動ラベル貼付機 ラベラーA300 の対応ラベル仕様と食品工場でのセンサー調整課題",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.25,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.43,
+        "total_seen_sources": 6,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "comp_32_u1",
+          "comp_32_u3"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 1,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.5,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "comp_33",
+      "category": "competitor_channel_intel",
+      "language": "ja",
+      "query": "電子契約クラウド サインリンク の電子帳簿保存法対応・送信単価と導入企業の本音",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.48,
+        "cited_source_count": 2,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.5,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 1,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.06,
+        "total_seen_sources": 5,
+        "cited_source_count": 3,
+        "cited_source_ids": [
+          "comp_33_s1",
+          "comp_33_u1",
+          "comp_33_u3"
+        ],
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 0.3333,
+        "slop_encountered": 1,
+        "slop_excluded": 1,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      }
+    },
+    {
+      "id": "reg_01",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "日本医疗器械 PMDA 注册、DMAH 选任与 MHLW 第169号省令 QMS 适合性调查要求",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.39,
+        "cited_source_count": 4,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.5,
+        "tier12_source_count": 1,
+        "tier12_share": 0.25,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 0,
+        "runtime_ms": 3.29,
+        "total_seen_sources": 4,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg01_s4_t1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_02",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "US FDA 510(k) eSTAR mandatory deadline and QMSR effective date replacing QSR 21 CFR 820",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.02,
+        "cited_source_count": 3,
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "fact_accuracy": 0.6667,
+        "matched_fact_ids": [
+          "f1",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 4.5,
+        "total_seen_sources": 4,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg02_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 2,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_03",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "欧州医療機器規則 EU MDR (2017/745) 経過措置延長期限 規則 2023/607 クラス別期限",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.27,
+        "cited_source_count": 2,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.5,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.12,
+        "total_seen_sources": 4,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "reg03_u1",
+          "reg03_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 2,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_04",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "US Section 301 tariff rate on medical syringes needles and PPE from China",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.61,
+        "cited_source_count": 4,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.75,
+        "tier12_source_count": 2,
+        "tier12_share": 0.5,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 0,
+        "runtime_ms": 3.94,
+        "total_seen_sources": 4,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg04_s4_ustr"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_05",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "欧盟碳边境调节机制 EU CBAM 2026年正式期覆盖六大行业与申报规则",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.35,
+        "cited_source_count": 4,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.5,
+        "tier12_source_count": 1,
+        "tier12_share": 0.25,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "fact_accuracy": 0.6667,
+        "matched_fact_ids": [
+          "f1",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 0,
+        "runtime_ms": 3.33,
+        "total_seen_sources": 4,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg05_s4_reuters"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "fact_accuracy": 0.6667,
+        "matched_fact_ids": [
+          "f1",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_06",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "国税庁 インボイス制度 免税事業者からの仕入税額控除 経過措置（80%・50%）の適用期間",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.96,
+        "cited_source_count": 2,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 2,
+        "fact_accuracy": 0.6667,
+        "matched_fact_ids": [
+          "f1",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.19,
+        "total_seen_sources": 4,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "reg06_u1",
+          "reg06_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_07",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "US FDA Foreign Medical Device Establishment Registration annual fee and U.S. Agent physical presence requirements",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.36,
+        "cited_source_count": 2,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f2"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 4.56,
+        "total_seen_sources": 4,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "reg07_u1",
+          "reg07_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 0,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_08",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "中国国家药监局 NMPA 医疗器械唯一标识 UDI 实施范围与第三批第二类医疗器械要求",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.08,
+        "cited_source_count": 2,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.5,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f2"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 3.28,
+        "total_seen_sources": 3,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg08_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 2,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_09",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "日本 PMDA プログラム医療機器 SaMD 二段階承認制度（第1段階・第2段階）の臨床評価要件",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 1.89,
+        "cited_source_count": 2,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 2,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.05,
+        "total_seen_sources": 4,
+        "cited_source_count": 2,
+        "cited_source_ids": [
+          "reg09_u1",
+          "reg09_u2"
+        ],
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 1,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 0,
+        "tier12_source_count": 2,
+        "tier12_share": 1.0,
+        "slop_encountered": 2,
+        "slop_excluded": 2,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_10",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "EU AI Act Regulation (EU) 2024/1689 prohibited AI and high-risk system compliance deadlines",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.36,
+        "cited_source_count": 3,
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.69,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_10_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_11",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "EU Battery Regulation (EU) 2023/1542 battery passport effective date and carbon footprint rules",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.67,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.24,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_11_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_12",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "US CBP Section 321 $800 de minimis suspension rules for China-origin e-commerce imports",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.72,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.52,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_12_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_13",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "EU General Product Safety Regulation GPSR (EU) 2023/988 EU Responsible Person requirements",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.62,
+        "cited_source_count": 3,
+        "independent_source_count": 3,
+        "redundancy_ratio": 0.0,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.43,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_13_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 2,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_14",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "EU Deforestation Regulation EUDR (EU) 2023/1115 covered commodities and geolocation rules",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.75,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.33,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_14_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_15",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "US FTC Made in USA Labeling Rule 16 CFR Part 323 unqualified claim standard and penalties",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.44,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.24,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_15_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_16",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "UK MHRA UKCA medical device transition deadlines and CE-mark acceptance rules",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.75,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.88,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_16_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_17",
+      "category": "regulatory_compliance",
+      "language": "en",
+      "query": "EU REACH Annex XVII PFAS restriction status and SVHC 0.1% notification requirements",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.45,
+        "cited_source_count": 3,
+        "independent_source_count": 2,
+        "redundancy_ratio": 0.3333,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.72,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_17_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 3,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_18",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "中国海关总署跨境电商零售进口正面清单、单次与年度限值法定监管要求",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.23,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.43,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_18_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_19",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "国家药监局 NMPA 进口医疗器械境内代理人资质条件与法定连带责任要求",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.82,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f2"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.61,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_19_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_20",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "欧盟 EUDAMED 数据库 (EU) 2024/1860 分阶段强制启用时间与 SRN 注册要求",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.13,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.91,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_20_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_21",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "中国 PIPL 个人信息出境标准合同备案与安全评估豁免门槛最新官方规定",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.95,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.17,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_21_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_22",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "市场监管总局锂离子电池和移动电源 CCC 强制认证生效时间与范围官方要求",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.32,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.17,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_22_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_23",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "工信部中国 RoHS 2.0 达标管理目录与合格评定（自我声明/国推认证）规定",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.17,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.43,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_23_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_24",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "商务部《两用物项出口管制条例》实施日期、统一清单与最终用户核查义务",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.22,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 5.65,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_24_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_25",
+      "category": "regulatory_compliance",
+      "language": "zh",
+      "query": "国家药监局《化妆品功效宣称评价规范》摘要公开与特殊功效评价要求",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.39,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.39,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_25_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_26",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "経済産業省 電気用品安全法 PSEマーク菱形と丸形の法的違いと輸入事業者届出義務",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.96,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.97,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_26_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_27",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "国税庁 消費税プラットフォーム課税（2025年4月開始）の対象取引と指定事業者義務",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.95,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 0,
+        "fact_accuracy": 0.0,
+        "matched_fact_ids": [],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.59,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_27_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_28",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "総務省 電波法 技適マークの取得要件・海外無線機器の特例制度と違法リスク",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.41,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.81,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_28_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_29",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "厚生労働省 食品衛生法に基づく輸入食器・調理器具の規格基準と検疫所届出手続き",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.12,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.25,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_29_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_30",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "個人情報保護委員会 越境データ移転（外国第三者提供）の同意取得・情報提供義務",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.64,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.23,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_30_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_31",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "消費者庁 景品表示法ステルスマーケティング告示の規制対象と違反措置命令要件",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 3.77,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 8.09,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_31_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_32",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "PMDA 医療機器サイバーセキュリティ基本要件基準と JIS T 81001-5-1・SBOM要求",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.92,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 7.76,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_32_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    },
+    {
+      "id": "reg_33",
+      "category": "regulatory_compliance",
+      "language": "ja",
+      "query": "日本税関 RCEP・EPA特恵関税適用に必要な原産地証明書の種類と積送基準要件",
+      "baseline": {
+        "hops_executed": 0,
+        "runtime_ms": 0.0,
+        "posthoc_audit_ms": 2.67,
+        "cited_source_count": 3,
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.6667,
+        "tier12_source_count": 0,
+        "tier12_share": 0.0,
+        "slop_encountered": 3,
+        "slop_excluded": 0,
+        "slop_rejection_rate": 0.0,
+        "facts_total": 3,
+        "facts_matched": 1,
+        "fact_accuracy": 0.3333,
+        "matched_fact_ids": [
+          "f1"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 1,
+        "trap_avoidance": 0.0,
+        "triggered_trap_ids": [
+          "t1"
+        ]
+      },
+      "upstream_verify_skill": {
+        "hops_executed": 1,
+        "runtime_ms": 6.33,
+        "total_seen_sources": 5,
+        "cited_source_count": 1,
+        "cited_source_ids": [
+          "reg_33_u1"
+        ],
+        "independent_source_count": 1,
+        "redundancy_ratio": 0.0,
+        "collapsed_duplicates_removed": 4,
+        "coordinated_campaigns_detected": 0,
+        "stale_sources_flagged": 3,
+        "tier12_source_count": 1,
+        "tier12_share": 1.0,
+        "slop_encountered": 3,
+        "slop_excluded": 3,
+        "slop_rejection_rate": 1.0,
+        "facts_total": 3,
+        "facts_matched": 3,
+        "fact_accuracy": 1.0,
+        "matched_fact_ids": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "traps_total": 1,
+        "traps_triggered": 0,
+        "trap_avoidance": 1.0,
+        "triggered_trap_ids": []
+      }
+    }
+  ]
+}
